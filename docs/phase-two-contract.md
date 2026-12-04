@@ -7,6 +7,7 @@
 - GET /health 返回 {"status":"ok"}。
 - GET /v1/foods?q=米饭&limit=20 返回 {"results":[FoodSummary]}。FoodSummary 使用 source_code、food_key、name、state、source_title。名称从中文名、原名、英文名依次选取。
 - GET /v1/foods/{source_code}/{food_key} 返回 {"food":FoodSummary,"version":str,"official_url":str,"nutrients":[Nutrient]}。Nutrient 使用 key、label、unit、per_100g、source_nutrient_code。per_100g 为精确十进制字符串，缺失或不可用于计算时为 null。四项固定 key 为 energy、protein、fat、carbohydrate，对应 kcal、g、g、g。没有量化值时仍返回该项。
+- 食物详情传 `expanded=true` 时增加 `fiber`（g）以及 `sodium`、`potassium`、`calcium`、`iron`、`vitamin_c`（mg）。膳食纤维按每 100 克可食部分的总膳食纤维取值。矿物质和维生素 C 按对应原始成分取值。旧日志只包含保存时的营养快照，新增项目缺值时按缺失处理。
 - USDA 营养素优先选择能量 1008、2048、2047 中首个合格值，蛋白质 1003、脂肪 1004、碳水化合物 1005。台湾食药署选用其热量、粗蛋白、粗脂肪和总碳水化合物定义，与原始分析项和方法关联。跨食物汇总使用标签所列近似定义，各条仍可查原始来源。数值范围检查要求有限、非负，且每百克质量成分至多 100 g，能量至多 1000 kcal。原数据库照原样保留可疑记录。
 - API 只用 API_DATABASE_URL，单独连接角色，仅授予查询所需对象的 SELECT。SQL 参数化，事务只读，查询字数、条数与超时有限制。服务默认监听 127.0.0.1。
 

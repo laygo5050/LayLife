@@ -23,6 +23,9 @@ final class OfflineFoodCatalogTests: XCTestCase {
             let portion = try DiaryEntry(day: "2026-12-04", detail: detail, grams: 150)
             XCTAssertEqual(portion.amount(.energy), Decimal(string: "160.5"))
             XCTAssertEqual(portion.amount(.protein), Decimal(string: "4.95"))
+            XCTAssertEqual(portion.amount(.fiber), Decimal(string: "7.05"))
+            XCTAssertEqual(portion.amount(.potassium), Decimal(string: "403.5"))
+            XCTAssertEqual(portion.amount(.vitaminC), Decimal(string: "8.1"))
         }
     }
 

@@ -23,6 +23,7 @@ jobs:
       - name: Build and test LayLife
         env:
           DEVELOPER_DIR: /Applications/Xcode_26.5.app/Contents/Developer
+          LAYLIFE_FOOD_API_BASE_URL: ${{ vars.LAYLIFE_FOOD_API_BASE_URL || 'https://laygo.cn/laylife' }}
         run: bash Build/build_ios.sh
 
       - name: Upload build logs

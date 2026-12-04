@@ -13,6 +13,20 @@ enum JournalFoodService {
         allowLoopback: allowsLoopback
     )
 
+    static let defaultAddress: String = {
+        guard let value = Bundle.main.object(forInfoDictionaryKey: "LayLifeFoodAPIBaseURL") as? String,
+              URLComponents(string: value)?.scheme?.lowercased() == "https",
+              (try? FoodClient(address: value)) != nil else { return "" }
+        return value
+    }()
+
+    static func preferredAddress(_ address: String) -> String {
+        if !address.isEmpty && usesBundledCatalog(address) {
+            return defaultAddress
+        }
+        return address
+    }
+
     static func usesBundledCatalog(_ address: String) -> Bool {
         FoodLookup.usesBundledCatalog(address, allowLoopback: allowsLoopback)
     }

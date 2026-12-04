@@ -4,12 +4,14 @@
 
 构建使用 GitHub 的 `macos-26` runner、Xcode 26.5 和仓库里的 `ios/LayLife.xcodeproj`。它会运行 Swift 包测试，启动模拟器并截图，然后编译 Release 设备版本并检查随包食物目录。GitHub runner 使用仓库中的验收数据快照和食物目录，无需访问营养数据库。
 
+GitHub 构建默认使用 `https://laygo.cn/laylife` 查询食物，可用仓库变量 `LAYLIFE_FOOD_API_BASE_URL` 覆盖。本机构建可用同名环境变量；未设置时使用随包食物目录。安装包内只保存 HTTPS 服务地址，数据库连接串保存在服务端。
+
 运行结束后在 **Artifacts** 下载：
 
 | 产物 | 内容 |
 |---|---|
 | `LayLife-unsigned-ipa` | `LayLife-unsigned.ipa` 与 `LayLife-unsigned.ipa.sha256` |
-| `xcode-build-logs` | Swift 测试、Xcode 构建日志和模拟器首页截图 |
+| `xcode-build-logs` | Swift 测试、Xcode 构建日志、模拟器首页和拍照界面预览截图 |
 
 解压 GitHub 下载的产物后，在包含 IPA 的目录核对文件。
 

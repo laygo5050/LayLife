@@ -36,6 +36,8 @@ public struct FoodSummary: Codable, Identifiable, Hashable, Sendable {
 
 public enum NutrientKey: String, CaseIterable, Codable, Sendable {
     case energy, protein, fat, carbohydrate
+    case fiber, sodium, potassium, calcium, iron
+    case vitaminC = "vitamin_c"
 
     public var label: String {
         switch self {
@@ -43,13 +45,28 @@ public enum NutrientKey: String, CaseIterable, Codable, Sendable {
         case .protein: "蛋白质"
         case .fat: "脂肪"
         case .carbohydrate: "碳水化合物"
+        case .fiber: "膳食纤维"
+        case .sodium: "钠"
+        case .potassium: "钾"
+        case .calcium: "钙"
+        case .iron: "铁"
+        case .vitaminC: "维生素 C"
         }
     }
 
     public var unit: String {
         switch self {
         case .energy: "kcal"
-        case .protein, .fat, .carbohydrate: "g"
+        case .protein, .fat, .carbohydrate, .fiber: "g"
+        case .sodium, .potassium, .calcium, .iron, .vitaminC: "mg"
+        }
+    }
+
+    fileprivate var maximumPer100g: Decimal {
+        switch unit {
+        case "kcal": 1_000
+        case "mg": 100_000
+        default: 100
         }
     }
 }
@@ -121,7 +138,7 @@ public struct DiaryEntry: Codable, Identifiable, Sendable {
               let raw = nutrient.per100g,
               raw.range(of: #"^[0-9]+(?:\.[0-9]+)?$"#, options: .regularExpression) != nil,
               let value = Decimal(string: raw, locale: Locale(identifier: "en_US_POSIX")),
-              value >= 0, value <= (nutrient.key == .energy ? 1_000 : 100) else { return nil }
+              value >= 0, value <= nutrient.key.maximumPer100g else { return nil }
         return value
     }
 

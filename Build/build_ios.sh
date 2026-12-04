@@ -10,6 +10,7 @@ release_dir="$root/release"
 project=ios/LayLife.xcodeproj
 scheme=LayLife
 bundle_id=app.laylife.journal
+food_api_base_url="${LAYLIFE_FOOD_API_BASE_URL:-}"
 mkdir -p "$log_dir" "$release_dir"
 
 die() {
@@ -54,6 +55,7 @@ xcodebuild build \
   -project "$project" -scheme "$scheme" -configuration Debug \
   -sdk iphonesimulator -destination "$destination" -derivedDataPath "$derived_data" \
   ARCHS="$(uname -m)" ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO \
+  LAYLIFE_FOOD_API_BASE_URL="$food_api_base_url" \
   2>&1 | tee "$log_dir/xcodebuild_debug.log"
 
 if [[ -n "$simulator" ]]; then
@@ -63,6 +65,9 @@ if [[ -n "$simulator" ]]; then
     xcrun simctl launch --terminate-running-process "$simulator" "$bundle_id"
     sleep 2
     xcrun simctl io "$simulator" screenshot "$log_dir/journal.png"
+    xcrun simctl launch --terminate-running-process "$simulator" "$bundle_id" --preview-food-camera
+    sleep 2
+    xcrun simctl io "$simulator" screenshot "$log_dir/camera-preview.png"
   } 2>&1 | tee "$log_dir/simulator_smoke.log"
 else
   printf 'No available iPhone simulator. Debug compilation verified.\n' | tee "$log_dir/simulator_smoke.log"
@@ -71,7 +76,8 @@ fi
 xcodebuild build \
   -project "$project" -scheme "$scheme" -configuration Release \
   -sdk iphoneos -destination "generic/platform=iOS" -derivedDataPath "$derived_data" \
-  CODE_SIGNING_ALLOWED=NO 2>&1 | tee "$log_dir/xcodebuild_release.log"
+  CODE_SIGNING_ALLOWED=NO LAYLIFE_FOOD_API_BASE_URL="$food_api_base_url" \
+  2>&1 | tee "$log_dir/xcodebuild_release.log"
 
 app="$derived_data/Build/Products/Release-iphoneos/LayLife.app"
 [[ -f "$app/Info.plist" && -x "$app/LayLife" ]] || die "Release app is incomplete: $app"

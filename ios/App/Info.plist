@@ -4,6 +4,8 @@
 <dict>
     <key>CFBundleDisplayName</key>
     <string>LayLife</string>
+    <key>LayLifeFoodAPIBaseURL</key>
+    <string>$(LAYLIFE_FOOD_API_BASE_URL)</string>
     <key>NSAppTransportSecurity</key>
     <dict>
         <key>NSAllowsLocalNetworking</key>

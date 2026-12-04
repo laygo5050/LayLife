@@ -25,7 +25,9 @@ uv pip install --python .venv/Scripts/python.exe -e ".[api,dev]"
 
 ## iOS 食物查询
 
-从 0.2.1 起，App 默认搜索随包的 USDA 和 TFDA 食物目录，可离线查询每 100 克可食部分的热量、蛋白质、脂肪和碳水化合物。设置里可填写 HTTPS 服务地址使用在线接口，清空地址即可恢复离线查询。旧版真机保存的 `http://127.0.0.1:8765` 会自动改用本机目录。饮食日志保存于设备本地。
+0.2.3 的 GitHub 构建默认通过 `https://laygo.cn/laylife` 查询服务器 PostgreSQL。除热量和三大营养素外，还能查询膳食纤维、钠、钾、钙、铁和维生素 C。缺失值按未知处理。设置里可填写其他 HTTPS 地址，清空地址可改用随包食物目录。在线搜索失败时，可在搜索页切换到本机目录。饮食日志保存于设备本地。
+
+正式 API 的容器构建定义位于 `Deploy/Dockerfile`。容器与 PostgreSQL 同用 `app_backend` Docker 网络，应用端口只映射到宿主机的 `127.0.0.1:8765`。已有 TLS 代理只转发 `/laylife/health` 和 `/laylife/v1/foods` 及食物详情，并移除 `/laylife/` 前缀。容器进程从服务器上的环境文件读取专用只读账号。可从手机网络请求 `https://laygo.cn/laylife/health` 检查 HTTPS 入口，再用搜索和详情确认数据库查询。
 
 在 Mac 上用 Xcode 打开 `ios/LayLife.xcodeproj`，选择共享的 LayLife scheme 和 iOS 17 或更高版本的模拟器。联调同机 API 时，可以在模拟器设置里手动填入 `http://127.0.0.1:8765`。真机运行需要 Apple 开发签名。搜索食物并输入可食部分克重，即可在所选日期查看汇总。
 

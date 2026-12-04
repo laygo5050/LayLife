@@ -2,17 +2,21 @@ import SwiftUI
 import LayLifeCore
 
 struct JournalView: View {
-    @AppStorage("food-api-address") private var address = ""
+    @AppStorage("food-api-address") private var address = JournalFoodService.defaultAddress
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var selectedDate = Date()
     @State private var entries: [DiaryEntry] = []
     @State private var problem: String?
     @State private var loaded = false
     @State private var adding = false
+    @State private var showingPhotoPreview = false
+    @State private var manualAfterPreview = false
     @State private var showSettings = false
     @State private var draftAddress = ""
     @State private var settingsError: String?
 
     private var dayKey: String { DiaryDay.key(for: selectedDate) }
+    private var lookupAddress: String { JournalFoodService.preferredAddress(address) }
     private var dayEntries: [DiaryEntry] {
         entries.filter { $0.day == dayKey }.sorted { $0.time < $1.time }
     }
@@ -20,11 +24,32 @@ struct JournalView: View {
     var body: some View {
         NavigationStack {
             List {
+                Section {
+                    VStack(spacing: 12) {
+                        Button { showingPhotoPreview = true } label: {
+                            Label("拍照识别", systemImage: "camera")
+                                .frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .controlSize(.large)
+                        .disabled(!loaded)
+                        .accessibilityHint("界面预览")
+                        Button { adding = true } label: {
+                            Label("手动记餐", systemImage: "plus")
+                                .frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(.bordered)
+                        .controlSize(.large)
+                        .disabled(!loaded)
+                    }
+                    .listRowInsets(EdgeInsets())
+                    .listRowBackground(Color.clear)
+                }
                 Section { controls }
                 Section("营养总计") {
-                    ForEach(NutrientKey.allCases, id: \.self) { key in
-                        LabeledContent(key.label, value: nutrientSummary(key))
-                    }
+                    nutrientModules
+                        .listRowInsets(EdgeInsets())
+                        .listRowBackground(Color.clear)
                 }
                 Section("饮食记录") {
                     if dayEntries.isEmpty { Text("尚无记录").foregroundStyle(.secondary) }
@@ -36,24 +61,23 @@ struct JournalView: View {
                 }
             }
             .listStyle(.insetGrouped)
-            .navigationTitle("饮食日记")
+            .navigationTitle("首页")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
-                        draftAddress = JournalFoodService.usesBundledCatalog(address) ? "" : address
+                        draftAddress = JournalFoodService.usesBundledCatalog(lookupAddress) ? "" : lookupAddress
                         settingsError = nil
                         showSettings = true
                     } label: { Image(systemName: "gearshape") }
                     .accessibilityLabel("设置")
                 }
-                ToolbarItem(placement: .bottomBar) {
-                    Button { adding = true } label: { Label("添加食物", systemImage: "plus") }
-                        .disabled(!loaded)
-                }
+            }
+            .sheet(isPresented: $showingPhotoPreview, onDismiss: continueToManualEntry) {
+                photoPreview
             }
             .sheet(isPresented: $adding) {
-                AddFoodView(address: address, day: dayKey) { entry in
+                AddFoodView(address: lookupAddress, day: dayKey) { entry in
                     var next = entries
                     next.append(entry)
                     try persist(next)
@@ -63,7 +87,14 @@ struct JournalView: View {
             .alert("未能完成", isPresented: shownProblem) {
                 Button("好", role: .cancel) { problem = nil }
             } message: { Text(problem ?? "") }
-            .task { reload() }
+            .task {
+                reload()
+                #if DEBUG
+                if ProcessInfo.processInfo.arguments.contains("--preview-food-camera") {
+                    showingPhotoPreview = true
+                }
+                #endif
+            }
         }
         .environment(\.locale, Locale(identifier: "zh_CN"))
     }
@@ -82,6 +113,43 @@ struct JournalView: View {
             Button("今天") { selectedDate = Date() }
         }
         .buttonStyle(.borderless)
+    }
+
+    private var nutrientModules: some View {
+        let secondaryLayout = dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 12))
+            : AnyLayout(HStackLayout(alignment: .top, spacing: 12))
+
+        return VStack(spacing: 12) {
+            nutrientModule("能量与宏量营养素", keys: [.energy, .protein, .fat, .carbohydrate])
+            secondaryLayout {
+                nutrientModule("膳食纤维", keys: [.fiber])
+                nutrientModule("维生素", keys: [.vitaminC])
+            }
+            nutrientModule("矿物质", keys: [.sodium, .potassium, .calcium, .iron])
+        }
+    }
+
+    private func nutrientModule(_ title: String, keys: [NutrientKey]) -> some View {
+        let columns = keys.count > 1 && !dynamicTypeSize.isAccessibilitySize ? 2 : 1
+        return VStack(alignment: .leading, spacing: 12) {
+            Text(title).font(.headline).accessibilityAddTraits(.isHeader)
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12, alignment: .leading), count: columns),
+                      alignment: .leading, spacing: 12) {
+                ForEach(keys, id: \.self) { key in
+                    VStack(alignment: .leading, spacing: 4) {
+                        if keys.count > 1 || key.label != title {
+                            Text(key.label).font(.subheadline).foregroundStyle(.secondary)
+                        }
+                        Text(nutrientSummary(key)).font(.body.weight(.medium)).monospacedDigit()
+                    }
+                    .accessibilityElement(children: .combine)
+                }
+            }
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 20))
     }
 
     private func nutrientSummary(_ key: NutrientKey) -> String {
@@ -143,6 +211,40 @@ struct JournalView: View {
     private func amount(_ entry: DiaryEntry, _ nutrient: Nutrient) -> String {
         guard let value = entry.amount(nutrient.key) else { return "缺失" }
         return "\(present(value, scale: 2)) \(nutrient.unit)"
+    }
+
+    private var photoPreview: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(spacing: 20) {
+                    CameraPreviewFrame()
+                    Text("界面预览")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                    Button {
+                        manualAfterPreview = true
+                        showingPhotoPreview = false
+                    } label: {
+                        Label("手动记餐", systemImage: "plus")
+                            .frame(maxWidth: .infinity)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .controlSize(.large)
+                    .disabled(!loaded)
+                }
+                .padding(24)
+                .frame(maxWidth: .infinity)
+            }
+            .navigationTitle("拍照识别")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("关闭") { showingPhotoPreview = false }
+                }
+            }
+        }
+        .presentationDetents([.large, .medium])
+        .presentationDragIndicator(.visible)
     }
 
     private var settings: some View {
@@ -210,6 +312,12 @@ struct JournalView: View {
         do { try persist(next) } catch { problem = error.localizedDescription }
     }
 
+    private func continueToManualEntry() {
+        guard manualAfterPreview else { return }
+        manualAfterPreview = false
+        adding = true
+    }
+
     private func commitAddress() {
         let trimmed = draftAddress.trimmingCharacters(in: .whitespacesAndNewlines)
         do {
@@ -223,6 +331,20 @@ struct JournalView: View {
         } catch {
             settingsError = "地址无效"
         }
+    }
+}
+
+private struct CameraPreviewFrame: View {
+    var body: some View {
+        ZStack {
+            Image(systemName: "viewfinder")
+                .font(.system(size: 170, weight: .ultraLight))
+            Image(systemName: "camera")
+                .font(.system(size: 32, weight: .light))
+        }
+        .foregroundStyle(.secondary)
+        .frame(width: 180, height: 240)
+        .accessibilityHidden(true)
     }
 }
 

@@ -46,12 +46,16 @@ def test_routes(monkeypatch):
             return [{"source_code": "sr", "food_key": "168878", "name_original": "Rice", "state": "cooked"}]
         if statement is cli.PROVENANCE_SQL:
             return [{"ds_title": "FoodData Central SR Legacy", "version": "2018-04", "official_url": "https://fdc.nal.usda.gov/"}]
-        assert params["codes"] == ["usda:1008", "usda:2048", "usda:2047", "usda:1003", "usda:1004", "usda:1005"]
+        legacy_codes = ["usda:1008", "usda:2048", "usda:2047", "usda:1003", "usda:1004", "usda:1005"]
+        expanded_codes = ["usda:1079", "usda:1093", "usda:1092", "usda:1087", "usda:1089", "usda:1162"]
+        assert params["codes"] in (legacy_codes, legacy_codes + expanded_codes)
         return [
             {"nutrient_code": "usda:1008", "amount": Decimal("1000.1"), "unit": "kcal", "basis": "per_100g_edible", "name": "Energy"},
             {"nutrient_code": "usda:2048", "amount": Decimal("123.40"), "unit": "kcal", "basis": "per_100g_edible", "name": "Energy (Atwater Specific Factors)"},
             {"nutrient_code": "usda:1003", "amount": Decimal("2.50"), "unit": "g", "basis": "per_100g_edible", "name": "Protein"},
             {"nutrient_code": "usda:1004", "amount": Decimal("-1"), "unit": "g", "basis": "per_100g_edible", "name": "Total lipid (fat)"},
+            {"nutrient_code": "usda:1079", "amount": Decimal("2.8"), "unit": "g", "basis": "per_100g_edible", "name": "Fiber, total dietary"},
+            {"nutrient_code": "usda:1092", "amount": Decimal("185"), "unit": "mg", "basis": "per_100g_edible", "name": "Potassium, K"},
         ]
     monkeypatch.setattr(api, "connection", lambda: Box(answer))
     assert client.get("/health").json() == {"status": "ok"}
@@ -66,6 +70,12 @@ def test_routes(monkeypatch):
     ]
     assert body["nutrients"][0]["label"] == "Energy (Atwater Specific Factors)" and body["nutrients"][0]["unit"] == "kcal"
     assert body["nutrients"][3]["label"] == "Carbohydrate, by difference" and body["nutrients"][3]["unit"] == "g"
+    expanded = client.get("/v1/foods/sr/168878", params={"expanded": "true"}).json()["nutrients"]
+    assert expanded[:4] == body["nutrients"]
+    assert [(n["key"], n["per_100g"], n["unit"]) for n in expanded[4:]] == [
+        ("fiber", "2.8", "g"), ("sodium", None, "mg"), ("potassium", "185", "mg"),
+        ("calcium", None, "mg"), ("iron", None, "mg"), ("vitamin_c", None, "mg"),
+    ]
     assert client.get("/v1/foods/sr/missing").status_code == 404
 def test_taiwan_ranges_and_connect(monkeypatch):
     rows = [

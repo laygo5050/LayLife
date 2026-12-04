@@ -29,6 +29,14 @@ _METRICS = (
     ("fat", "g", Decimal("100"), (("usda:1004", "Total lipid (fat)"), ("tw:粗脂肪:g", "粗脂肪"))),
     ("carbohydrate", "g", Decimal("100"), (("usda:1005", "Carbohydrate, by difference"), ("tw:總碳水化合物:g", "總碳水化合物"))),
 )
+_ADDITIONAL_METRICS = (
+    ("fiber", "g", Decimal("100"), (("usda:1079", "Fiber, total dietary"), ("tw:膳食纖維:g", "膳食纖維"))),
+    ("sodium", "mg", Decimal("100000"), (("usda:1093", "Sodium, Na"), ("tw:鈉:mg", "鈉"))),
+    ("potassium", "mg", Decimal("100000"), (("usda:1092", "Potassium, K"), ("tw:鉀:mg", "鉀"))),
+    ("calcium", "mg", Decimal("100000"), (("usda:1087", "Calcium, Ca"), ("tw:鈣:mg", "鈣"))),
+    ("iron", "mg", Decimal("100000"), (("usda:1089", "Iron, Fe"), ("tw:鐵:mg", "鐵"))),
+    ("vitamin_c", "mg", Decimal("100000"), (("usda:1162", "Vitamin C, total ascorbic acid"), ("tw:維生素C:mg", "維生素C"))),
+)
 _METRIC_SQL = """
 SELECT cn.nutrient_code, cn.amount, cn.unit, cn.basis, n.name
 FROM public.current_nutrients AS cn
@@ -104,7 +112,11 @@ def _number(amount: object) -> Decimal | None:
         return None
     return Decimal(0) if number == 0 else number
 
-def nutrients_for(source: str, rows: list[dict]) -> list[dict]:
+def _metrics(expanded: bool):
+    return _METRICS + _ADDITIONAL_METRICS if expanded else _METRICS
+
+
+def nutrients_for(source: str, rows: list[dict], *, expanded: bool = False) -> list[dict]:
     prefix = "tw:" if source == "tfda" else "usda:"
     grouped: dict[str, list[dict]] = {}
     for row in rows:
@@ -112,7 +124,7 @@ def nutrients_for(source: str, rows: list[dict]) -> list[dict]:
         if isinstance(code, str):
             grouped.setdefault(code, []).append(row)
     items = []
-    for key, unit, limit, choices in _METRICS:
+    for key, unit, limit, choices in _metrics(expanded):
         picked = per_100g = label = None
         for code, fallback in choices:
             if not code.startswith(prefix):
@@ -156,12 +168,12 @@ def search_rows(conn, query: str, limit: int) -> list[dict]:
     return [summary(row, titles.get(str(row.get("source_code")))) for row in rows]
 
 
-def metric_codes(source: str) -> list[str]:
+def metric_codes(source: str, *, expanded: bool = False) -> list[str]:
     prefix = "tw:" if source == "tfda" else "usda:"
-    return [code for _, _, _, choices in _METRICS for code, _ in choices if code.startswith(prefix)]
+    return [code for _, _, _, choices in _metrics(expanded) for code, _ in choices if code.startswith(prefix)]
 
 
-def food_detail(conn, source: str, food_key: str) -> dict:
+def food_detail(conn, source: str, food_key: str, *, expanded: bool = False) -> dict:
     params = {"source": source, "food_key": food_key}
     foods = query_all(conn, FOOD_SQL, params)
     if len(foods) != 1:
@@ -169,9 +181,10 @@ def food_detail(conn, source: str, food_key: str) -> dict:
     found = query_all(conn, PROVENANCE_SQL, params)
     if len(found) != 1:
         raise HTTPException(status_code=404, detail="not found")
-    codes = metric_codes(source)
+    codes = metric_codes(source, expanded=expanded)
     row = found[0]
-    nutrients = nutrients_for(source, query_all(conn, _METRIC_SQL, {**params, "codes": codes}))
+    observations = query_all(conn, _METRIC_SQL, {**params, "codes": codes})
+    nutrients = nutrients_for(source, observations, expanded=expanded)
     version = row.get("version") if isinstance(row.get("version"), str) else ""
     official = row.get("official_url") if isinstance(row.get("official_url"), str) else ""
     return {"food": summary(foods[0], row.get("ds_title")), "version": version, "official_url": official, "nutrients": nutrients}
@@ -187,9 +200,9 @@ def search(q: str = Query(min_length=1, max_length=300), limit: int = Query(20, 
         return {"results": search_rows(conn, query, limit)}
 
 @app.get("/v1/foods/{source_code}/{food_key}")
-def detail(source_code: str, food_key: str) -> dict:
+def detail(source_code: str, food_key: str, expanded: bool = False) -> dict:
     with connection() as conn:
-        return food_detail(conn, _clean(source_code, 200, False), _clean(food_key, 200, False))
+        return food_detail(conn, _clean(source_code, 200, False), _clean(food_key, 200, False), expanded=expanded)
 def serve() -> None:
     import uvicorn
     uvicorn.run(app, host="127.0.0.1", port=8000)

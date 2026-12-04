@@ -1,4 +1,4 @@
-"""Build the app's four-nutrient catalog from verified public source archives."""
+"""Build the app's nutrition catalog from verified public source archives."""
 
 import argparse
 import json
@@ -32,7 +32,7 @@ def catalog_for(source, manifest, raw_dir):
     foods, definitions, observations, _portions, food_aliases = read_dataset(
         source, path, ROOT / "data" / "index"
     )
-    wanted = set(metric_codes(source))
+    wanted = set(metric_codes(source, expanded=True))
     names = {row["nutrient_code"]: row["name"] for row in definitions if row["nutrient_code"] in wanted}
     values = defaultdict(list)
     for row in observations:
@@ -65,7 +65,7 @@ def catalog_for(source, manifest, raw_dir):
                 "food": summary({**row, "source_code": source}, manifest["title"]),
                 "version": manifest["version"],
                 "official_url": manifest["url"],
-                "nutrients": nutrients_for(source, values[key]),
+                "nutrients": nutrients_for(source, values[key], expanded=True),
             },
             "aliases": sorted(aliases[key] - preferred),
             "preferred_aliases": sorted(preferred),

@@ -55,7 +55,9 @@ public struct FoodClient: Sendable {
               food.foodKey.range(of: valid, options: .regularExpression) != nil else {
             throw FoodClientError.invalidFood
         }
-        return try await request(["v1", "foods", food.sourceCode, food.foodKey])
+        return try await request(
+            ["v1", "foods", food.sourceCode, food.foodKey], query: [URLQueryItem(name: "expanded", value: "true")]
+        )
     }
 
     private func request<T: Decodable>(_ segments: [String], query: [URLQueryItem] = []) async throws -> T {
