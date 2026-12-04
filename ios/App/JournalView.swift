@@ -21,8 +21,12 @@ struct JournalView: View {
         NavigationStack {
             List {
                 Section { controls }
-                Section { metrics }
-                Section {
+                Section("营养总计") {
+                    ForEach(NutrientKey.allCases, id: \.self) { key in
+                        LabeledContent(key.label, value: nutrientSummary(key))
+                    }
+                }
+                Section("饮食记录") {
                     if dayEntries.isEmpty { Text("尚无记录").foregroundStyle(.secondary) }
                     ForEach(dayEntries) { entry in
                         NavigationLink { detail(entry) } label: { row(entry) }
@@ -32,8 +36,6 @@ struct JournalView: View {
                 }
             }
             .listStyle(.insetGrouped)
-            .scrollContentBackground(.hidden)
-            .background(Color(.systemGroupedBackground))
             .navigationTitle("饮食日记")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -46,8 +48,7 @@ struct JournalView: View {
                     .accessibilityLabel("设置")
                 }
                 ToolbarItem(placement: .bottomBar) {
-                    Button { adding = true } label: { Label("添加", systemImage: "plus") }
-                        .frame(maxWidth: .infinity)
+                    Button { adding = true } label: { Label("添加食物", systemImage: "plus") }
                         .disabled(!loaded)
                 }
             }
@@ -64,7 +65,6 @@ struct JournalView: View {
             } message: { Text(problem ?? "") }
             .task { reload() }
         }
-        .tint(.indigo)
         .environment(\.locale, Locale(identifier: "zh_CN"))
     }
 
@@ -84,36 +84,12 @@ struct JournalView: View {
         .buttonStyle(.borderless)
     }
 
-    private var metrics: some View {
-        LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 12) {
-            ForEach(NutrientKey.allCases, id: \.self) { tile($0) }
-        }
-        .listRowInsets(EdgeInsets(top: 8, leading: 0, bottom: 8, trailing: 0))
-        .listRowBackground(Color.clear)
-    }
-
-    private func tile(_ key: NutrientKey) -> some View {
+    private func nutrientSummary(_ key: NutrientKey) -> String {
         let total = DailyTotal.calculate(key, entries: dayEntries)
-        let allMissing = total.measured == 0 && total.missing > 0
-        let tone: Color = key == .protein || key == .carbohydrate ? .teal : .indigo
-        return VStack(alignment: .leading, spacing: 6) {
-            Label(key.label, systemImage: symbol(key))
-                .font(.subheadline.weight(.semibold))
-                .foregroundStyle(tone)
-                .lineLimit(1)
-                .minimumScaleFactor(0.7)
-            Text(allMissing ? "—" : present(total.known))
-                .font(.title2.weight(.semibold))
-                .monospacedDigit()
-            Text("\(key.unit) · 缺 \(total.missing)")
-                .font(.caption)
-                .foregroundStyle(total.missing > 0 ? Color.orange : Color.secondary)
-        }
-        .padding(12)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(key.label) \(allMissing ? "无可用数值" : present(total.known) + " " + key.unit)，缺失 \(total.missing) 条")
+        if total.measured == 0 && total.missing > 0 { return "—" }
+        let amount = "\(present(total.known)) \(key.unit)"
+        guard total.missing > 0 else { return amount }
+        return "\(amount) · 缺 \(total.missing)"
     }
 
     private func row(_ entry: DiaryEntry) -> some View {
@@ -201,15 +177,6 @@ struct JournalView: View {
 
     private var shownProblem: Binding<Bool> {
         Binding(get: { problem != nil }, set: { if !$0 { problem = nil } })
-    }
-
-    private func symbol(_ key: NutrientKey) -> String {
-        switch key {
-        case .energy: "flame.fill"
-        case .protein: "fish.fill"
-        case .fat: "drop.fill"
-        case .carbohydrate: "leaf.fill"
-        }
     }
 
     private func present(_ value: Decimal, scale: Int = 1) -> String {

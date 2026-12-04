@@ -38,8 +38,7 @@ struct AddFoodView: View {
         NavigationStack {
             List {
                 if term.isEmpty {
-                    ContentUnavailableView("搜索食物", systemImage: "magnifyingglass",
-                                           description: Text("输入米饭、菠菜或拼音。"))
+                    EmptyView()
                 } else if completedQuery != term {
                     ProgressView("搜索中")
                 } else if let error {
