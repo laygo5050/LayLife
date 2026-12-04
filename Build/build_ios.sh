@@ -51,7 +51,8 @@ fi
 xcodebuild build \
   -project "$project" -scheme "$scheme" -configuration Debug \
   -sdk iphonesimulator -destination "$destination" -derivedDataPath "$derived_data" \
-  CODE_SIGNING_ALLOWED=NO 2>&1 | tee "$log_dir/xcodebuild_debug.log"
+  ARCHS="$(uname -m)" ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO \
+  2>&1 | tee "$log_dir/xcodebuild_debug.log"
 
 if [[ -n "$simulator" ]]; then
   {
