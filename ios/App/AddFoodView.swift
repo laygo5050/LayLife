@@ -1,6 +1,23 @@
 import SwiftUI
 import LayLifeCore
 
+enum JournalFoodService {
+    #if targetEnvironment(simulator)
+    static let allowsLoopback = true
+    #else
+    static let allowsLoopback = false
+    #endif
+
+    static let lookup = FoodLookup(
+        catalogURL: Bundle.main.url(forResource: "food-catalog", withExtension: "json"),
+        allowLoopback: allowsLoopback
+    )
+
+    static func usesBundledCatalog(_ address: String) -> Bool {
+        FoodLookup.usesBundledCatalog(address, allowLoopback: allowsLoopback)
+    }
+}
+
 struct AddFoodView: View {
     let address: String
     let day: String
@@ -12,8 +29,10 @@ struct AddFoodView: View {
     @State private var completedQuery = ""
     @State private var error: String?
     @State private var retry = 0
+    @State private var useBundled = false
 
     private var term: String { query.trimmingCharacters(in: .whitespacesAndNewlines) }
+    private var lookupAddress: String { useBundled ? "" : address }
 
     var body: some View {
         NavigationStack {
@@ -29,6 +48,13 @@ struct AddFoodView: View {
                         Button("重试") {
                             completedQuery = ""
                             retry += 1
+                        }
+                        if !JournalFoodService.usesBundledCatalog(lookupAddress) {
+                            Button("使用本机食物目录") {
+                                completedQuery = ""
+                                useBundled = true
+                                retry += 1
+                            }
                         }
                     }
                 } else if matches.isEmpty {
@@ -53,7 +79,7 @@ struct AddFoodView: View {
             }
             .task(id: SearchRequest(query: term, attempt: retry)) { await search(term) }
             .navigationDestination(for: FoodSummary.self) { food in
-                PortionView(address: address, day: day, food: food) { entry in
+                PortionView(address: lookupAddress, day: day, food: food) { entry in
                     try onSave(entry)
                     dismiss()
                 }
@@ -70,7 +96,7 @@ struct AddFoodView: View {
         }
         do {
             try await Task.sleep(for: .milliseconds(250))
-            let results = try await FoodClient(address: address).search(requested)
+            let results = try await JournalFoodService.lookup.search(requested, address: lookupAddress)
             guard !Task.isCancelled, requested == term else { return }
             matches = results
             error = nil
@@ -150,7 +176,7 @@ private struct PortionView: View {
         }
         .task(id: retry) {
             do {
-                let item = try await FoodClient(address: address).detail(food)
+                let item = try await JournalFoodService.lookup.detail(food, address: address)
                 guard !Task.isCancelled else { return }
                 detail = item
             } catch {

@@ -23,11 +23,18 @@ uv pip install --python .venv/Scripts/python.exe -e ".[api,dev]"
 
 此检查直接读取官方压缩包比对三种食物的原值，并用 150 g 白饭、100 g 生鸡胸肉和 100 g 生西兰花核对汇总。真实数据的接口结果保存在 `reports/phase-two-api.json`。
 
-## iOS 连接地址
+## iOS 食物查询
 
-本地同机模拟器可用 `http://127.0.0.1:8765`。在 Mac 上使用模拟器而 API 在 Windows 上时，可以转发 Windows 服务到 Mac 的回环地址，或使用受控环境中提供的 HTTPS 服务地址。设备内的饮食日志只保存于本地。
+从 0.2.1 起，App 默认搜索随包的 USDA 和 TFDA 食物目录，可离线查询每 100 克可食部分的热量、蛋白质、脂肪和碳水化合物。设置里可填写 HTTPS 服务地址使用在线接口，清空地址即可恢复离线查询。旧版真机保存的 `http://127.0.0.1:8765` 会自动改用本机目录。饮食日志保存于设备本地。
 
-在 Mac 上用 Xcode 打开 `ios/LayLife.xcodeproj`，选择共享的 LayLife scheme 和 iOS 17 或更高版本的模拟器。点击运行，在页面设置中填入实际服务地址。真机运行需要本机 Apple 开发签名。搜索食物并输入可食部分克重，即可在所选日期查看汇总。
+在 Mac 上用 Xcode 打开 `ios/LayLife.xcodeproj`，选择共享的 LayLife scheme 和 iOS 17 或更高版本的模拟器。联调同机 API 时，可以在模拟器设置里手动填入 `http://127.0.0.1:8765`。真机运行需要 Apple 开发签名。搜索食物并输入可食部分克重，即可在所选日期查看汇总。
+
+更新随包目录时，在项目根目录运行以下命令。生成器校验三个官方原始压缩包的 SHA-256，并把来源、版本和官方链接写入每条记录。
+
+```powershell
+.\.venv\Scripts\python.exe -m laylife download
+.\.venv\Scripts\python.exe scripts/build_food_catalog.py
+```
 
 核心数据模型使用独立 Swift 包。先保存真实 API 核对报告，再从项目根目录运行模型测试。
 

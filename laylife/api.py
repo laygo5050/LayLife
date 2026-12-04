@@ -155,6 +155,12 @@ def search_rows(conn, query: str, limit: int) -> list[dict]:
     }
     return [summary(row, titles.get(str(row.get("source_code")))) for row in rows]
 
+
+def metric_codes(source: str) -> list[str]:
+    prefix = "tw:" if source == "tfda" else "usda:"
+    return [code for _, _, _, choices in _METRICS for code, _ in choices if code.startswith(prefix)]
+
+
 def food_detail(conn, source: str, food_key: str) -> dict:
     params = {"source": source, "food_key": food_key}
     foods = query_all(conn, FOOD_SQL, params)
@@ -163,8 +169,7 @@ def food_detail(conn, source: str, food_key: str) -> dict:
     found = query_all(conn, PROVENANCE_SQL, params)
     if len(found) != 1:
         raise HTTPException(status_code=404, detail="not found")
-    prefix = "tw:" if source == "tfda" else "usda:"
-    codes = [code for _key, _unit, _limit, choices in _METRICS for code, _name in choices if code.startswith(prefix)]
+    codes = metric_codes(source)
     row = found[0]
     nutrients = nutrients_for(source, query_all(conn, _METRIC_SQL, {**params, "codes": codes}))
     version = row.get("version") if isinstance(row.get("version"), str) else ""

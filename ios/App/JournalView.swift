@@ -2,7 +2,7 @@ import SwiftUI
 import LayLifeCore
 
 struct JournalView: View {
-    @AppStorage("food-api-address") private var address = "http://127.0.0.1:8765"
+    @AppStorage("food-api-address") private var address = ""
     @State private var selectedDate = Date()
     @State private var entries: [DiaryEntry] = []
     @State private var problem: String?
@@ -39,7 +39,7 @@ struct JournalView: View {
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
-                        draftAddress = address
+                        draftAddress = JournalFoodService.usesBundledCatalog(address) ? "" : address
                         settingsError = nil
                         showSettings = true
                     } label: { Image(systemName: "gearshape") }
@@ -172,11 +172,15 @@ struct JournalView: View {
     private var settings: some View {
         NavigationStack {
             Form {
-                TextField("食物接口", text: $draftAddress)
-                    .textInputAutocapitalization(.never)
-                    .autocorrectionDisabled()
-                    .keyboardType(.URL)
-                    .onSubmit(commitAddress)
+                Section {
+                    TextField("HTTPS 服务地址", text: $draftAddress)
+                        .textInputAutocapitalization(.never)
+                        .autocorrectionDisabled()
+                        .keyboardType(.URL)
+                        .onSubmit(commitAddress)
+                } footer: {
+                    Text("留空时使用本机食物目录，无需联网。")
+                }
                 if let settingsError {
                     Text(settingsError).font(.footnote).foregroundStyle(.red)
                 }
@@ -242,8 +246,12 @@ struct JournalView: View {
     private func commitAddress() {
         let trimmed = draftAddress.trimmingCharacters(in: .whitespacesAndNewlines)
         do {
-            _ = try FoodClient(address: trimmed)
-            address = trimmed
+            if JournalFoodService.usesBundledCatalog(trimmed) {
+                address = ""
+            } else {
+                _ = try FoodClient(address: trimmed)
+                address = trimmed
+            }
             showSettings = false
         } catch {
             settingsError = "地址无效"

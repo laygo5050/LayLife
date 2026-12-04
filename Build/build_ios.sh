@@ -71,6 +71,7 @@ xcodebuild build \
 
 app="$derived_data/Build/Products/Release-iphoneos/LayLife.app"
 [[ -f "$app/Info.plist" && -x "$app/LayLife" ]] || die "Release app is incomplete: $app"
+[[ -s "$app/food-catalog.json" ]] || die "Release app is missing the offline food catalog"
 
 staging="$(mktemp -d "$release_dir/.ipa.XXXXXX")"
 trap 'rm -rf -- "$staging"' EXIT
