@@ -1,0 +1,377 @@
+================================================================================
+FoodData_Central_sr_legacy_food_csv_2018-04.zip
+bytes 6074592
+sha256 b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0
+crc_bad_member None
+members 19
+  FoodData_Central_sr_legacy_food_csv_2018-04/ 0
+  FoodData_Central_sr_legacy_food_csv_2018-04/food_update_log_entry.csv 623888
+  FoodData_Central_sr_legacy_food_csv_2018-04/sr_legacy_food.csv 130404
+  FoodData_Central_sr_legacy_food_csv_2018-04/Download & API Field Descriptions-2019-10-11-16-22.xlsx 447102
+  FoodData_Central_sr_legacy_food_csv_2018-04/food_nutrient_source.csv 602
+  FoodData_Central_sr_legacy_food_csv_2018-04/food_attribute_type.csv 331
+  FoodData_Central_sr_legacy_food_csv_2018-04/measure_unit.csv 1955
+  FoodData_Central_sr_legacy_food_csv_2018-04/food_nutrient_conversion_factor.csv 183104
+  FoodData_Central_sr_legacy_food_csv_2018-04/nutrient.csv 21464
+  FoodData_Central_sr_legacy_food_csv_2018-04/food_nutrient_derivation.csv 6853
+  FoodData_Central_sr_legacy_food_csv_2018-04/food_attribute.csv 63688
+  FoodData_Central_sr_legacy_food_csv_2018-04/food.csv 793104
+  FoodData_Central_sr_legacy_food_csv_2018-04/food_protein_conversion_factor.csv 90043
+  FoodData_Central_sr_legacy_food_csv_2018-04/food_category.csv 997
+  FoodData_Central_sr_legacy_food_csv_2018-04/all_downloaded_table_record_counts.csv 291
+  FoodData_Central_sr_legacy_food_csv_2018-04/food_nutrient.csv 36366059
+  FoodData_Central_sr_legacy_food_csv_2018-04/retention_factor.csv 13304
+  FoodData_Central_sr_legacy_food_csv_2018-04/food_calorie_conversion_factor.csv 129904
+  FoodData_Central_sr_legacy_food_csv_2018-04/food_portion.csv 918790
+TABLE food.csv rows=7793
+  columns: fdc_id,data_type,description,food_category_id,publication_date
+TABLE food_nutrient.csv rows=644125
+  columns: id,fdc_id,nutrient_id,amount,data_points,derivation_id,min,max,median,footnote,min_year_acquired
+TABLE nutrient.csv rows=474
+  columns: id,name,unit_name,nutrient_nbr,rank
+TABLE food_nutrient_derivation.csv rows=64
+  columns: id,code,description,source_id
+TABLE food_category.csv rows=28
+  columns: id,code,description
+TABLE food_portion.csv rows=14449
+  columns: id,fdc_id,seq_num,amount,measure_unit_id,portion_description,modifier,gram_weight,data_points,footnote,min_year_acquired
+TABLE measure_unit.csv rows=122
+  columns: id,name
+MISSING foundation_food.csv
+TABLE sr_legacy_food.csv rows=7793
+  columns: fdc_id,NDB_number
+TABLE food_nutrient_source.csv rows=10
+  columns: id,code,description
+TABLE food_attribute.csv rows=1074
+  columns: id,fdc_id,seq_num,food_attribute_type_id,name,value
+TABLE food_attribute_type.csv rows=5
+  columns: id,name,description
+MISSING input_food.csv
+MISSING sub_sample_food.csv
+MISSING sub_sample_result.csv
+MISSING sample_food.csv
+MISSING acquisition_sample.csv
+MISSING agricultural_acquisition.csv
+MISSING market_acquisition.csv
+sr data_types {'sr_legacy_food': 7793}
+SAMPLE_FOODS
+  168249|Pork, fresh, loin, tenderloin, separable lean only, raw
+  168462|Spinach, raw
+  168482|Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)
+  168877|Rice, white, long-grain, regular, raw, enriched
+  168878|Rice, white, long-grain, regular, enriched, cooked
+  169705|Oats (Includes foods for USDA's Food Distribution Program)
+  170379|Broccoli, raw
+  170457|Tomatoes, red, ripe, raw, year round average
+  171077|Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw
+  171265|Milk, whole, 3.25% milkfat, with added vitamin D
+  171287|Egg, whole, raw, fresh
+  171688|Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)
+  171790|Beef, ground, 95% lean meat / 5% fat, raw
+  172430|Peanuts, all types, raw
+  172449|Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)
+  173944|Bananas, raw
+sr_legacy_food ids 7793 overlap food 7793
+legacy header ['fdc_id', 'NDB_number']
+DERIVATIONS
+  1|A|Analytical
+  2|AI|Analytical data; from the literature or  government;  incomplete documentation
+  3|AR|Analytical data; derived by linear regression
+  4|AS|Summed
+  5|BD|Based on same food; Drained solids from solids and liquids or vice versa (canned fruits and vegetables)
+  6|BFAN|Based on another form of the food or similar food; Concentration adjustment; Ash; Retention factors not used
+  8|BFCN|Based on another form of the food or similar food; Concentration adjustment; Carbohydrate; Retention factors not used
+  10|BFFN|Based on another form of the food or similar food; Concentration adjustment; Fat; Retention factors not used
+  11|BFFY|Based on another form of the food or similar food; Concentration adjustment; Fat; Retention factors used
+  12|BFNN|Based on another form of the food or similar food; Concentration adjustment; Non-fat solids; Retention factors not used
+  13|BFNY|Based on another form of the food or similar food; Concentration adjustment; Non-fat solids; Retentions factors used
+  14|BFPN|Based on another form of the food or similar food; Concentration adjustment; Protein; Retention factors not used
+  15|BFPY|Based on another form of the food or similar food; Concentration adjustment; Protein; Retention factors used
+  16|BFSN|Based on another form of the food or similar food; Concentration adjustment; Solids; Retention factors not used
+  17|BFSY|Based on another form of the food or similar food; Concentration adjustment; Solids; Retention factors used
+  18|BFYN|Based on another form of the food or similar food; Concentration adjustment; Yield; Retention factors not used
+  19|BFYY|Based on another form of the food or similar food; Concentration adjustment; Yield; Retention factors used
+  20|BFZN|Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors not used
+  21|BFZY|Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors used
+  22|BNA|Based on another form of the same food or similar food: constituents normalized to total; vitamin A
+  23|CAAN|Calculated from different food; From average values for food category; Ash; Retention factors not used
+  27|CAFN|Calculated from different food; From average values for food category; Fat; Retention factors not used
+  33|CASN|Calculated from different food; From average values for food category; Solids; Retention factors not used
+  35|CAZN|Calculated from different food; From average values for food category; No adjustment; Retention factors not used
+  37|DA|Concentration adjustment using factor; derived from analytical data
+  38|DI|Concentration adjustment using factor; derived from imputed data
+  39|FLA|Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Analytical data
+  40|FLC|Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving
+  41|FLM|Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Manuf. Calc. data/100
+  42|JA|Aggregated data involving combinations of data with only source codes 1 and 12 and/or 13
+  43|JO|Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13
+  44|LC|Label claim (back calculated from label by NDL staff; Calculated from label claim/serving (g or %RDI)
+  46|MA|Manufacturer supplied(industry or trade association), Analytical data, incomplete documentation
+  47|MC|Manufacturer supplied; Calculated by manufacturer or unknown if analytical or calculated
+  48|ML|Manufacturer supplied; Value upon which manufacturer based label claim for fortified/enriched nutrient
+  49|NC|Calculated
+  50|NP|Nutrient that is based on other nutrient/s; calculated by difference or summed (with or without activity factors) Ex. Proximate component other than CHO by difference. Vitamin A calculated from components when one of the component values is not source code 1 or 7
+  51|NR|Nutrient that is based on other nutrient/s; value used directly, ex. Nut.#204 from Nut.#298
+  52|O|Other procedure used from imputing
+  53|PAE|Based on physical composition; Derived from analytical data; Estimated physical composition
+  54|PAK|Based on physical composition; Derived from analytical data; Known physical composition
+  55|PIE|Based on physical composition; Derived from imputed data; Estimated physical composition
+  56|PIK|Based on physical composition; Derived from imputed data; Known physical composition
+  57|RA|Recipe; Approximate ingredient proportions (ex. combination of several recipes)
+  58|RC|Recipe; Cookbook
+  59|RF|Recipe; Formulary of standard products (formulary or standards of identity)
+  60|RK|Recipe; Known formulation (dissection data or proprietary formulation)
+  61|RKA|Recipe; Known formulation; No adjustments applied, combination of source codes 1, 12, and/or 6.
+  62|RKI|Recipe;Known formulation;No adjustments applied, combination of source codes which includes codes other than 1,12,or 6
+  63|RP|Recipe; Per package directions (ex. refrigerated dough, toast, cake mix)
+  64|RPA|Recipe; Per package directions; No adjustments applied, combination of source codes 1, 12, and/or 6.
+  65|RPI|Recipe;Per package directions;No adjustments applied, combination of source codes which incl codes other than 1,12,or 6
+  66|S|Product standard, such as enrichment level specified in CFR or AMS commodity standard
+  67|T|Taken from another source--other tables of food composition
+  68|Z|Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)
+  70|LCCS|Calculated from value per serving size measure
+  71|LCSA|Calculated from an approximate value per serving size measure
+  72|LCSE|Calculated from an exact value per serving size measure
+  73|LCSL|Calculated from a less than value per serving size measure
+  74|LCSG|Calculated from a greater than value per serving size measure
+  75|LCCD|Calculated from a daily value percentage per serving size measure
+  77|LCGE|Given by information provider as an exact value per 100 unit measure
+  78|LCGA|Given by information provider as an approximate value per 100 unit measure
+  79|LCGL|Given by information provider as a less than value per 100 unit measure
+NUTRIENT_NAMES
+  2047|957|KCAL|Energy (Atwater General Factors)
+  2048|958|KCAL|Energy (Atwater Specific Factors)
+  1003|203|G|Protein
+  1005|205|G|Carbohydrate, by difference
+  1006|206|G|Fiber, crude (DO NOT USE - Archived)
+  1008|208|KCAL|Energy
+  1009|209|G|Starch
+  1050|205.2|G|Carbohydrate, by summation
+  1051|255|G|Water
+  1053|257|G|Adjusted Protein
+  1062|268|kJ|Energy
+  1063|269.3|G|Sugars, Total NLEA
+  1066|273|G|Fiber, neutral detergent (DO NOT USE - Archived)
+  1067|274|G|Reducing sugars
+  1070|282|G|Nonstarch polysaccharides
+  1071|283|G|Resistant starch
+  1072|284|G|Carbohydrate, other
+  1079|291|G|Fiber, total dietary
+  1082|295|G|Fiber, soluble
+  1084|297|G|Fiber, insoluble
+  1086|299|G|Total sugar alcohols
+  1104|318|IU|Vitamin A, IU
+  1105|319|UG|Retinol
+  1106|320|UG|Vitamin A, RAE
+  1107|321|UG|Carotene, beta
+  1108|322|UG|Carotene, alpha
+  1109|323|MG|Vitamin E (alpha-tocopherol)
+  1110|324|IU|Vitamin D (D2 + D3), International Units
+  1111|325|UG|Vitamin D2 (ergocalciferol)
+  1112|326|UG|Vitamin D3 (cholecalciferol)
+  1114|328|UG|Vitamin D (D2 + D3)
+  1118|332|UG|Carotene, gamma
+  1124|340|IU|Vitamin E (label entry primarily)
+  1156|392|MCG_RE|Vitamin A, RE
+  1157|393|MCG_RE|Carotene
+  1158|394|MG_ATE|Vitamin E
+  1159|321.1|UG|cis-beta-Carotene
+  1167|406|MG|Niacin
+  1168|407|MG|Niacin from tryptophan, determined
+  1169|409|MG|Niacin equivalent N406 +N407
+  1177|417|UG|Folate, total
+  1179|419|UG|Folate, free
+  1180|421|MG|Choline, total
+  1186|431|UG|Folic acid
+  1187|432|UG|Folate, food
+  1188|433|UG|5-methyl tetrahydrofolate (5-MTHF)
+  1189|434|UG|Folate, not 5-MTHF
+  1190|435|UG|Folate, DFE
+  1191|436|UG|10-Formyl folic acid (10HCOFA)
+  1192|437|UG|5-Formyltetrahydrofolic acid (5-HCOH4
+  1193|438|UG|Tetrahydrofolic acid (THF)
+  1194|450|MG|Choline, free
+  1195|451|MG|Choline, from phosphocholine
+  1196|452|MG|Choline, from phosphotidyl choline
+  1197|453|MG|Choline, from glycerophosphocholine
+  1199|455|MG|Choline, from sphingomyelin
+  1235|539|G|Sugars, added
+  1236|549|G|Sugars, intrinsic
+  1242|573|MG|Vitamin E, added
+  1245|576|MG|Niacin, added
+  1248|583|MG|Vitamin E, intrinsic
+  1251|586|MG|Niacin, intrinsic
+  1253|601|MG|Cholesterol
+  1257|605|G|Fatty acids, total trans
+  1258|606|G|Fatty acids, total saturated
+  1291|644|G|Fatty acids, other than 607-615, 617-621, 624-632, 652-654, 686-689)
+  1292|645|G|Fatty acids, total monounsaturated
+  1293|646|G|Fatty acids, total polyunsaturated
+  1318|677|G|Fatty acids, saturated, other
+  1319|678|G|Fatty acids, monounsat., other
+  1320|679|G|Fatty acids, polyunsat., other
+  1326|690|G|Fatty acids, total sat., NLEA
+  1327|691|G|Fatty acids, total monounsat., NLEA
+  1328|692|G|Fatty acids, total polyunsat., NLEA
+  1329|693|G|Fatty acids, total trans-monoenoic
+  1330|694|G|Fatty acids, total trans-dienoic
+  1331|695|G|Fatty acids, total trans-polyenoic
+  2000|269|G|Sugars, Total
+  2028|321.2|UG|trans-beta-Carotene
+  2033|293|G|Total dietary fiber (AOAC 2011.25)
+  2034|293.1|G|Insoluble dietary fiber (IDF)
+  2035|293.2|G|Soluble dietary fiber (SDFP+SDFS)
+  2036|954|G|Soluble dietary fiber (SDFP)
+  2037|953|G|Soluble dietary fiber (SDFS)
+  2038|293.3|G|High Molecular Weight Dietary Fiber (HMWDF)
+  2039|956|G|Carbohydrates
+  2042|500|G|Amino acids
+  2059||UG|Vitamin D4
+  2065|293.4|G|Low Molecular Weight Dietary Fiber (LMWDF)
+food_nutrient total 644125 null_amount 0 zero 175731 negative 0 dupes 0 has_loq False
+================================================================================
+FoodData_Central_foundation_food_csv_2026-10-29.zip
+bytes 1127612
+sha256 e396b1ffc3ea05d1bdccbcddbfd2a4fcb42f64d37fabdacdd9c35158c4ced817
+crc_bad_member None
+members 15
+  FoodData_Central_foundation_food_csv_2026-10-29/ 0
+  FoodData_Central_foundation_food_csv_2026-10-29/agricultural_samples.csv 38059
+  FoodData_Central_foundation_food_csv_2026-10-29/food_protein_conversion_factor.csv 6311
+  FoodData_Central_foundation_food_csv_2026-10-29/acquisition_samples.csv 155847
+  FoodData_Central_foundation_food_csv_2026-10-29/lab_method_nutrient.csv 9480
+  FoodData_Central_foundation_food_csv_2026-10-29/sub_sample_result.csv 5820403
+  FoodData_Central_foundation_food_csv_2026-10-29/measure_unit.csv 1969
+  FoodData_Central_foundation_food_csv_2026-10-29/market_acquisition.csv 917658
+  FoodData_Central_foundation_food_csv_2026-10-29/Download API Field Descriptions.xlsx 32849
+  FoodData_Central_foundation_food_csv_2026-10-29/lab_method.csv 13084
+  FoodData_Central_foundation_food_csv_2026-10-29/foundation_food.csv 18053
+  FoodData_Central_foundation_food_csv_2026-10-29/food_category.csv 997
+  FoodData_Central_foundation_food_csv_2026-10-29/food_attribute_type.csv 331
+  FoodData_Central_foundation_food_csv_2026-10-29/lab_method_code.csv 4582
+  FoodData_Central_foundation_food_csv_2026-10-29/nutrient.csv 21556
+TABLE food.csv rows=424
+  columns: fdc_id,NDB_number,footnote
+MISSING food_nutrient.csv
+TABLE nutrient.csv rows=477
+  columns: id,name,unit_name,nutrient_nbr,rank
+MISSING food_nutrient_derivation.csv
+TABLE food_category.csv rows=28
+  columns: id,code,description
+MISSING food_portion.csv
+TABLE measure_unit.csv rows=123
+  columns: id,name
+TABLE foundation_food.csv rows=424
+  columns: fdc_id,NDB_number,footnote
+MISSING sr_legacy_food.csv
+MISSING food_nutrient_source.csv
+MISSING food_attribute.csv
+TABLE food_attribute_type.csv rows=5
+  columns: id,name,description
+MISSING input_food.csv
+MISSING sub_sample_food.csv
+TABLE sub_sample_result.csv rows=147720
+  columns: food_nutrient_id,adjusted_amount,lab_method_id,nutrient_name
+MISSING sample_food.csv
+MISSING acquisition_sample.csv
+MISSING agricultural_acquisition.csv
+TABLE market_acquisition.csv rows=7607
+  columns: fdc_id,brand_description,expiration_date,label_weight,location,acquisition_date,sales_type,sample_lot_nbr,sell_by_date,store_city,store_name,store_state,upc_code,acquisition_number
+================================================================================
+FoodData_Central_foundation_food_csv_2026-04-30.zip
+bytes 3825741
+sha256 70457ee9d9342f43bda2010318c85f04210c689fdeb9cd2da4c513b0e8dbc655
+crc_bad_member None
+members 26
+  FoodData_Central_foundation_food_csv_2026-04-30/ 0
+  FoodData_Central_foundation_food_csv_2026-04-30/agricultural_samples.csv 38059
+  FoodData_Central_foundation_food_csv_2026-04-30/food_protein_conversion_factor.csv 5516
+  FoodData_Central_foundation_food_csv_2026-04-30/acquisition_samples.csv 155247
+  FoodData_Central_foundation_food_csv_2026-04-30/sample_food.csv 39068
+  FoodData_Central_foundation_food_csv_2026-04-30/lab_method_nutrient.csv 9424
+  FoodData_Central_foundation_food_csv_2026-04-30/food_attribute.csv 753585
+  FoodData_Central_foundation_food_csv_2026-04-30/sub_sample_result.csv 5294585
+  FoodData_Central_foundation_food_csv_2026-04-30/food_nutrient_conversion_factor.csv 197078
+  FoodData_Central_foundation_food_csv_2026-04-30/measure_unit.csv 1969
+  FoodData_Central_foundation_food_csv_2026-04-30/sub_sample_food.csv 1478511
+  FoodData_Central_foundation_food_csv_2026-04-30/input_food.csv 327265
+  FoodData_Central_foundation_food_csv_2026-04-30/market_acquisition.csv 914133
+  FoodData_Central_foundation_food_csv_2026-04-30/Download API Field Descriptions.xlsx 32849
+  FoodData_Central_foundation_food_csv_2026-04-30/food_component.csv 158565
+  FoodData_Central_foundation_food_csv_2026-04-30/food.csv 7229830
+  FoodData_Central_foundation_food_csv_2026-04-30/lab_method.csv 13084
+  FoodData_Central_foundation_food_csv_2026-04-30/foundation_food.csv 17257
+  FoodData_Central_foundation_food_csv_2026-04-30/food_calorie_conversion_factor.csv 12061
+  FoodData_Central_foundation_food_csv_2026-04-30/food_category.csv 997
+  FoodData_Central_foundation_food_csv_2026-04-30/food_attribute_type.csv 331
+  FoodData_Central_foundation_food_csv_2026-04-30/food_portion.csv 714051
+  FoodData_Central_foundation_food_csv_2026-04-30/food_nutrient.csv 10089141
+  FoodData_Central_foundation_food_csv_2026-04-30/lab_method_code.csv 4582
+  FoodData_Central_foundation_food_csv_2026-04-30/nutrient.csv 21556
+  FoodData_Central_foundation_food_csv_2026-04-30/food_update_log_entry.csv 5235383
+TABLE food.csv rows=87990
+  columns: fdc_id,data_type,description,food_category_id,publication_date
+TABLE food_nutrient.csv rows=170469
+  columns: id,fdc_id,nutrient_id,amount,data_points,derivation_id,min,max,median,footnote,min_year_acquired
+TABLE nutrient.csv rows=477
+  columns: id,name,unit_name,nutrient_nbr,rank
+MISSING food_nutrient_derivation.csv
+TABLE food_category.csv rows=28
+  columns: id,code,description
+TABLE food_portion.csv rows=10951
+  columns: id,fdc_id,seq_num,amount,measure_unit_id,portion_description,modifier,gram_weight,data_points,footnote,min_year_acquired
+TABLE measure_unit.csv rows=123
+  columns: id,name
+TABLE foundation_food.csv rows=395
+  columns: fdc_id,NDB_number,footnote
+MISSING sr_legacy_food.csv
+MISSING food_nutrient_source.csv
+TABLE food_attribute.csv rows=9380
+  columns: id,fdc_id,seq_num,food_attribute_type_id,name,value
+TABLE food_attribute_type.csv rows=5
+  columns: id,name,description
+TABLE input_food.csv rows=6038
+  columns: id,fdc_id,fdc_of_input_food,seq_num,amount,ingredient_code,ingredient_description,unit,portion_code,portion_description,gram_weight,retention_code
+TABLE sub_sample_food.csv rows=75055
+  columns: fdc_id,fdc_id_of_sample_food
+TABLE sub_sample_result.csv rows=134267
+  columns: food_nutrient_id,adjusted_amount,lab_method_id,nutrient_name
+TABLE sample_food.csv rows=4079
+  columns: fdc_id
+MISSING acquisition_sample.csv
+MISSING agricultural_acquisition.csv
+TABLE market_acquisition.csv rows=7577
+  columns: fdc_id,brand_description,expiration_date,label_weight,location,acquisition_date,sales_type,sample_lot_nbr,sell_by_date,store_city,store_name,store_state,upc_code,acquisition_number
+foundation_food columns ['fdc_id', 'NDB_number', 'footnote']
+april food data_types {'sample_food': 4079, 'market_acquisition': 7577, 'sub_sample_food': 75055, 'foundation_food': 469, 'agricultural_acquisition': 810}
+foundation ids 395 food ids 87990
+foundation ids missing from food 0
+food ids not in foundation 87595
+food_nutrient columns ['id', 'fdc_id', 'nutrient_id', 'amount', 'data_points', 'derivation_id', 'min', 'max', 'median', 'footnote', 'min_year_acquired']
+april nutrient rows 170469 on foundation ids 17008 null 33 zero 36484 loq 0 loq_null 0 loq_zero 0 loq_value 0
+================================================================================
+FoodData_Central_foundation_food_json_2026-10-29.zip
+bytes 696866
+sha256 dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579
+crc_bad_member None
+members 1
+  FoodData_Central_foundation_food_json_2026-10-29.json 9349340
+MISSING food.csv
+MISSING food_nutrient.csv
+MISSING nutrient.csv
+MISSING food_nutrient_derivation.csv
+MISSING food_category.csv
+MISSING food_portion.csv
+MISSING measure_unit.csv
+MISSING foundation_food.csv
+MISSING sr_legacy_food.csv
+MISSING food_nutrient_source.csv
+MISSING food_attribute.csv
+MISSING food_attribute_type.csv
+MISSING input_food.csv
+MISSING sub_sample_food.csv
+MISSING sub_sample_result.csv
+MISSING sample_food.csv
+MISSING acquisition_sample.csv
+MISSING agricultural_acquisition.csv
+MISSING market_acquisition.csv

@@ -1,0 +1,7 @@
+{
+  "active_version_after_failure": "2026-10-29",
+  "failed_version_committed_rows": 0,
+  "failed_version": "2026-04-30",
+  "task_status": "failed",
+  "reason": "ValueError: nutrient_id 2066 has no definition"
+}

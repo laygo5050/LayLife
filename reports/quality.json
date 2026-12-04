@@ -1,0 +1,30 @@
+{
+  "scope": "active",
+  "total": 6829,
+  "groups": [
+    {
+      "source_code": "foundation",
+      "issue": "negative",
+      "count": 10,
+      "distinct_details": 10
+    },
+    {
+      "source_code": "foundation",
+      "issue": "nonquantified",
+      "count": 5137,
+      "distinct_details": 1
+    },
+    {
+      "source_code": "tfda",
+      "issue": "nonquantified",
+      "count": 1681,
+      "distinct_details": 1645
+    },
+    {
+      "source_code": "tfda",
+      "issue": "suspicious_g_per_100g",
+      "count": 1,
+      "distinct_details": 1
+    }
+  ]
+}

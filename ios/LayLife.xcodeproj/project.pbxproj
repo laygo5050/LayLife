@@ -1,0 +1,140 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 60;
+    objects = {
+        AA1000000000000000000001 /* LayLifeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000011; };
+        AA1000000000000000000002 /* JournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000012; };
+        AA1000000000000000000003 /* AddFoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000013; };
+        AA1000000000000000000004 /* LayLifeCore in Frameworks */ = {isa = PBXBuildFile; productRef = AA1000000000000000000052; };
+        AA1000000000000000000011 /* LayLifeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayLifeApp.swift; sourceTree = "<group>"; };
+        AA1000000000000000000012 /* JournalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalView.swift; sourceTree = "<group>"; };
+        AA1000000000000000000013 /* AddFoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFoodView.swift; sourceTree = "<group>"; };
+        AA1000000000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        AA1000000000000000000015 /* LayLife.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = LayLife.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        AA1000000000000000000021 = {
+            isa = PBXGroup;
+            children = (AA1000000000000000000022, AA1000000000000000000023);
+            sourceTree = "<group>";
+        };
+        AA1000000000000000000022 /* App */ = {
+            isa = PBXGroup;
+            children = (AA1000000000000000000011, AA1000000000000000000012, AA1000000000000000000013, AA1000000000000000000014);
+            path = App;
+            sourceTree = "<group>";
+        };
+        AA1000000000000000000023 /* Products */ = {
+            isa = PBXGroup;
+            children = (AA1000000000000000000015);
+            name = Products;
+            sourceTree = "<group>";
+        };
+        AA1000000000000000000031 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (AA1000000000000000000001, AA1000000000000000000002, AA1000000000000000000003);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        AA1000000000000000000032 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = (AA1000000000000000000004);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        AA1000000000000000000033 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        AA1000000000000000000041 /* LayLife */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = AA1000000000000000000062;
+            buildPhases = (AA1000000000000000000031, AA1000000000000000000032, AA1000000000000000000033);
+            buildRules = ();
+            dependencies = ();
+            name = LayLife;
+            packageProductDependencies = (AA1000000000000000000052);
+            productName = LayLife;
+            productReference = AA1000000000000000000015;
+            productType = "com.apple.product-type.application";
+        };
+        AA1000000000000000000042 /* Project object */ = {
+            isa = PBXProject;
+            attributes = { LastUpgradeCheck = 1600; };
+            buildConfigurationList = AA1000000000000000000061;
+            compatibilityVersion = "Xcode 15.0";
+            developmentRegion = "zh-Hans";
+            hasScannedForEncodings = 0;
+            knownRegions = ("zh-Hans", en, Base);
+            mainGroup = AA1000000000000000000021;
+            packageReferences = (AA1000000000000000000051);
+            productRefGroup = AA1000000000000000000023;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (AA1000000000000000000041);
+        };
+        AA1000000000000000000051 /* Local LayLifeCore */ = {isa = XCLocalSwiftPackageReference; relativePath = "."; };
+        AA1000000000000000000052 /* LayLifeCore */ = {
+            isa = XCSwiftPackageProductDependency;
+            package = AA1000000000000000000051;
+            productName = LayLifeCore;
+        };
+        AA1000000000000000000061 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (AA1000000000000000000071, AA1000000000000000000072);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        AA1000000000000000000062 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (AA1000000000000000000073, AA1000000000000000000074);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        AA1000000000000000000071 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; };
+            name = Debug;
+        };
+        AA1000000000000000000072 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; SWIFT_COMPILATION_MODE = wholemodule; };
+            name = Release;
+        };
+        AA1000000000000000000073 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_FILE = App/Info.plist;
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                MARKETING_VERSION = 0.2.0;
+                PRODUCT_BUNDLE_IDENTIFIER = app.laylife.journal;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        AA1000000000000000000074 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_FILE = App/Info.plist;
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                MARKETING_VERSION = 0.2.0;
+                PRODUCT_BUNDLE_IDENTIFIER = app.laylife.journal;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
+    };
+    rootObject = AA1000000000000000000042;
+}

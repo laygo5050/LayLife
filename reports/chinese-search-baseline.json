@@ -1,0 +1,2034 @@
+{
+  "米饭": [
+    {
+      "source_code": "sr",
+      "food_key": "168878",
+      "name_zh": "强化长粒白米，熟",
+      "name_original": "Rice, white, long-grain, regular, enriched, cooked",
+      "state": "cooked",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0550601",
+      "name_zh": "白饭",
+      "name_original": "白飯",
+      "state": "cooked",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R0300201",
+      "name_zh": "糯米饭团",
+      "name_original": "糯米飯糰",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "白饭": [
+    {
+      "source_code": "sr",
+      "food_key": "168878",
+      "name_zh": "强化长粒白米，熟",
+      "name_original": "Rice, white, long-grain, regular, enriched, cooked",
+      "state": "cooked",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0550601",
+      "name_zh": "白饭",
+      "name_original": "白飯",
+      "state": "cooked",
+      "match": "exact"
+    }
+  ],
+  "生米": [
+    {
+      "source_code": "sr",
+      "food_key": "168877",
+      "name_zh": "强化长粒白米，生",
+      "name_original": "Rice, white, long-grain, regular, raw, enriched",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0500801",
+      "name_zh": "黑籼糯糙米",
+      "name_original": "黑秈糯糙米",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0500802",
+      "name_zh": "黑籼糯糙米(2025年取样)",
+      "name_original": "黑秈糯糙米(2025年取樣)",
+      "state": "raw",
+      "match": "ilike"
+    }
+  ],
+  "大米": [
+    {
+      "source_code": "sr",
+      "food_key": "168877",
+      "name_zh": "强化长粒白米，生",
+      "name_original": "Rice, white, long-grain, regular, raw, enriched",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "790214",
+      "name_zh": "未强化白大米粉",
+      "name_original": "Flour, rice, white, unenriched",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "小米": [
+    {
+      "source_code": "tfda",
+      "food_key": "A0200101",
+      "name_zh": "小米",
+      "name_original": "小米",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2779257",
+      "name_zh": "小米，膨化",
+      "name_original": "Millet, puffed",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2779243",
+      "name_zh": "小米，膨化，有机",
+      "name_original": "Millet, puffed, organic",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0200102",
+      "name_zh": "小米(2025年取样)",
+      "name_original": "小米(2025年取樣)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2779260",
+      "name_zh": "小米粉，预糊化，有机",
+      "name_original": "Millet, flour, pre-gelatinized, organic",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0200201",
+      "name_zh": "糯小米",
+      "name_original": "糯小米",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2779265",
+      "name_zh": "预糊化小米粉",
+      "name_original": "Millet, flour, pre-gelatinized",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "燕麦": [
+    {
+      "source_code": "sr",
+      "food_key": "169705",
+      "name_zh": "燕麦",
+      "name_original": "Oats (Includes foods for USDA's Food Distribution Program)",
+      "state": null,
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0800101",
+      "name_zh": "燕麦",
+      "name_original": "燕麥",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2779253",
+      "name_zh": "燕麦，膨化",
+      "name_original": "Oats, puffed",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0810101",
+      "name_zh": "燕麦片",
+      "name_original": "燕麥片",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R1500101",
+      "name_zh": "燕麦奶",
+      "name_original": "燕麥奶",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2346397",
+      "name_zh": "燕麦，全谷物，钢切",
+      "name_original": "Oats, whole grain, steel cut",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2346396",
+      "name_zh": "燕麦，全谷物，压片，老式",
+      "name_original": "Oats, whole grain, rolled, old fashioned",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2261421",
+      "name_zh": "燕麦粉，全谷物",
+      "name_original": "Flour, oat, whole grain",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "鸡蛋": [
+    {
+      "source_code": "sr",
+      "food_key": "171287",
+      "name_zh": "鸡蛋，全蛋，生",
+      "name_original": "Egg, whole, raw, fresh",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "K0100101",
+      "name_zh": "鸡蛋(白壳)",
+      "name_original": "雞蛋(白殼)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "K0100102",
+      "name_zh": "鸡蛋(黄壳)",
+      "name_original": "雞蛋(黃殼)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R2000701",
+      "name_zh": "鸡蛋面",
+      "name_original": "雞蛋麵",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "K0100401",
+      "name_zh": "鸡蛋(高DHA)",
+      "name_original": "雞蛋(高DHA)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "323793",
+      "name_zh": "鸡蛋，蛋清，干燥",
+      "name_original": "Egg, white, dried",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "329490",
+      "name_zh": "鸡蛋，全蛋，干燥",
+      "name_original": "Egg, whole, dried",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "329716",
+      "name_zh": "鸡蛋，蛋黄，干燥",
+      "name_original": "Egg, yolk, dried",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "鸡胸肉": [
+    {
+      "source_code": "sr",
+      "food_key": "171077",
+      "name_zh": "去皮去骨鸡胸肉，生",
+      "name_original": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2759004",
+      "name_zh": "午餐肉，鸡胸肉，切片",
+      "name_original": "Lunchmeat, chicken breast, sliced",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "I0402401",
+      "name_zh": "去皮清肉(土鸡)",
+      "name_original": "去皮清肉(土雞)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "I0402402",
+      "name_zh": "去皮清肉(肉鸡)",
+      "name_original": "去皮清肉(肉雞)",
+      "state": "raw",
+      "match": "ilike"
+    }
+  ],
+  "牛肉": [
+    {
+      "source_code": "sr",
+      "food_key": "171790",
+      "name_zh": "碎牛肉，95% 瘦肉，生",
+      "name_original": "Beef, ground, 95% lean meat / 5% fat, raw",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "P1000201",
+      "name_zh": "牛肉酱",
+      "name_original": "牛肉醬",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5200101",
+      "name_zh": "片状肉干(牛肉)",
+      "name_original": "片狀肉乾(牛肉)",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5100201",
+      "name_zh": "切片火腿(牛肉)",
+      "name_original": "切片火腿(牛肉)",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R2800401",
+      "name_zh": "牛肉馅饼",
+      "name_original": "牛肉餡餅",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5300101",
+      "name_zh": "牛肉香肠",
+      "name_original": "牛肉香腸",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2727573",
+      "name_zh": "牛肉，里脊牛排，生",
+      "name_original": "Beef, tenderloin steak, raw",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2758991",
+      "name_zh": "博洛尼亚香肠，牛肉",
+      "name_original": "Bologna, beef",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "猪肉": [
+    {
+      "source_code": "sr",
+      "food_key": "168249",
+      "name_zh": "猪里脊，分离瘦肉，生",
+      "name_original": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5200201",
+      "name_zh": "片状肉干(猪肉)",
+      "name_original": "片狀肉乾(豬肉)",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5200301",
+      "name_zh": "条状肉干(猪肉)",
+      "name_original": "條狀肉乾(豬肉)",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5600101",
+      "name_zh": "猪肉脯",
+      "name_original": "豬肉脯",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5600201",
+      "name_zh": "猪肉酥",
+      "name_original": "豬肉酥",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5100301",
+      "name_zh": "切片火腿(猪肉)",
+      "name_original": "切片火腿(豬肉)",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5100601",
+      "name_zh": "条状火腿(猪肉)",
+      "name_original": "條狀火腿(豬肉)",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R2201401",
+      "name_zh": "猪肉锅贴",
+      "name_original": "豬肉鍋貼",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "豆腐": [
+    {
+      "source_code": "sr",
+      "food_key": "172449",
+      "name_zh": "软豆腐，硫酸钙与氯化镁凝固",
+      "name_original": "Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)",
+      "state": null,
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4700401",
+      "name_zh": "豆腐皮",
+      "name_original": "豆腐皮",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4700901",
+      "name_zh": "传统豆腐",
+      "name_original": "傳統豆腐",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4700902",
+      "name_zh": "传统豆腐(2022年取样)",
+      "name_original": "傳統豆腐(2022年取樣)",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4701001",
+      "name_zh": "冷冻豆腐",
+      "name_original": "冷凍豆腐",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4701201",
+      "name_zh": "嫩豆腐",
+      "name_original": "嫩豆腐",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "K0150301",
+      "name_zh": "蒸蛋(市售)",
+      "name_original": "蒸蛋(市售)",
+      "state": "cooked",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4700801",
+      "name_zh": "百页豆腐",
+      "name_original": "百頁豆腐",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "豆浆": [
+    {
+      "source_code": "tfda",
+      "food_key": "R5000101",
+      "name_zh": "豆浆",
+      "name_original": "豆漿",
+      "state": null,
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "H1150201",
+      "name_zh": "豆浆(无糖)",
+      "name_original": "豆漿(無糖)",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5010101",
+      "name_zh": "豆浆粉",
+      "name_original": "豆漿粉",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5000501",
+      "name_zh": "豆浆优酪乳",
+      "name_original": "豆漿優酪乳",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2257044",
+      "name_zh": "豆浆，加糖，原味，冷藏",
+      "name_original": "Soy milk, sweetened, plain, refrigerated",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "1999630",
+      "name_zh": "豆浆，未加糖，原味，常温",
+      "name_original": "Soy milk, unsweetened, plain, shelf stable",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5000301",
+      "name_zh": "咸豆浆",
+      "name_original": "鹹豆漿",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "H1150301",
+      "name_zh": "全豆豆浆",
+      "name_original": "全豆豆漿",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "菠菜": [
+    {
+      "source_code": "sr",
+      "food_key": "168462",
+      "name_zh": "菠菜，生",
+      "name_original": "Spinach, raw",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E5000101",
+      "name_zh": "菠菜",
+      "name_original": "菠菜",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "1999632",
+      "name_zh": "菠菜，幼嫩",
+      "name_original": "Spinach, baby",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "1999633",
+      "name_zh": "菠菜，成熟",
+      "name_original": "Spinach, mature",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R2000501",
+      "name_zh": "菠菜面",
+      "name_original": "菠菜麵",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E5000201",
+      "name_zh": "菠菜(叶)(有机)",
+      "name_original": "菠菜(葉)(有機)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E5000301",
+      "name_zh": "冷冻菠菜",
+      "name_original": "冷凍菠菜",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "西兰花": [
+    {
+      "source_code": "sr",
+      "food_key": "170379",
+      "name_zh": "西兰花，生",
+      "name_original": "Broccoli, raw",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "747447",
+      "name_zh": "西兰花，生",
+      "name_original": "Broccoli, raw",
+      "state": "raw",
+      "match": "ilike"
+    }
+  ],
+  "西红柿": [
+    {
+      "source_code": "sr",
+      "food_key": "170457",
+      "name_zh": "红色成熟番茄，生，全年均值",
+      "name_original": "Tomatoes, red, ripe, raw, year round average",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E74001",
+      "name_zh": "大番茄平均值(红色系)",
+      "name_original": "大番茄平均值(紅色系)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E74003",
+      "name_zh": "大番茄平均值(绿色系)",
+      "name_original": "大番茄平均值(綠色系)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E74004",
+      "name_zh": "小番茄平均值(红色系)",
+      "name_original": "小番茄平均值(紅色系)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400101",
+      "name_zh": "牛番茄",
+      "name_original": "牛番茄",
+      "state": "raw",
+      "match": "similarity"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400102",
+      "name_zh": "红番茄",
+      "name_original": "紅番茄",
+      "state": "raw",
+      "match": "similarity"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400103",
+      "name_zh": "桃太郎番茄",
+      "name_original": "桃太郎番茄",
+      "state": "raw",
+      "match": "similarity"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400201",
+      "name_zh": "黄番茄",
+      "name_original": "黃番茄",
+      "state": "raw",
+      "match": "similarity"
+    }
+  ],
+  "番茄": [
+    {
+      "source_code": "sr",
+      "food_key": "170457",
+      "name_zh": "红色成熟番茄，生，全年均值",
+      "name_original": "Tomatoes, red, ripe, raw, year round average",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2685582",
+      "name_zh": "番茄泥，罐装",
+      "name_original": "Tomato, puree, canned",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "747693",
+      "name_zh": "番茄沙司，餐厅",
+      "name_original": "Ketchup, restaurant",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "333281",
+      "name_zh": "番茄，罐装，红色，成熟，切丁",
+      "name_original": "Tomatoes, canned, red, ripe, diced",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2685579",
+      "name_zh": "番茄酱汁，罐装，加盐",
+      "name_original": "Tomato, sauce, canned, with salt added",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2685580",
+      "name_zh": "番茄膏，罐装，未加盐",
+      "name_original": "Tomato, paste, canned, without salt added",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400101",
+      "name_zh": "牛番茄",
+      "name_original": "牛番茄",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400102",
+      "name_zh": "红番茄",
+      "name_original": "紅番茄",
+      "state": "raw",
+      "match": "ilike"
+    }
+  ],
+  "黄瓜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E6400101",
+      "name_zh": "胡瓜",
+      "name_original": "胡瓜",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0410401",
+      "name_zh": "大黄鱼",
+      "name_original": "大黃魚",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0410501",
+      "name_zh": "小黄鱼(去皮)",
+      "name_original": "小黃魚(去皮)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0410601",
+      "name_zh": "小黄鱼(含皮)",
+      "name_original": "小黃魚(含皮)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2346406",
+      "name_zh": "黄瓜，带皮，生",
+      "name_original": "Cucumber, with peel, raw",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6400201",
+      "name_zh": "花胡瓜(有机)",
+      "name_original": "花胡瓜(有機)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4401601",
+      "name_zh": "腌渍花胡瓜",
+      "name_original": "醃漬花胡瓜",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6400301",
+      "name_zh": "水果小胡瓜",
+      "name_original": "水果小胡瓜",
+      "state": "raw",
+      "match": "ilike"
+    }
+  ],
+  "胡萝卜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E0200101",
+      "name_zh": "胡萝卜",
+      "name_original": "胡蘿蔔",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2258586",
+      "name_zh": "胡萝卜，成熟，生",
+      "name_original": "Carrots, mature, raw",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2258587",
+      "name_zh": "胡萝卜，迷你，生",
+      "name_original": "Carrots, baby, raw",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E02001",
+      "name_zh": "胡萝卜平均值",
+      "name_original": "胡蘿蔔平均值",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "746764",
+      "name_zh": "胡萝卜，冷冻，未制备",
+      "name_original": "Carrots, frozen, unprepared",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E0200201",
+      "name_zh": "黄胡萝卜",
+      "name_original": "黃胡蘿蔔",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E0200301",
+      "name_zh": "冷冻胡萝卜",
+      "name_original": "冷凍胡蘿蔔",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "O0703001",
+      "name_zh": "维生素强化饮料(胡萝卜素)",
+      "name_original": "維生素強化飲料(胡蘿蔔素)",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "土豆": [
+    {
+      "source_code": "sr",
+      "food_key": "170026",
+      "name_zh": "马铃薯，肉和皮，生",
+      "name_original": "Potatoes, flesh and skin, raw",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1700101",
+      "name_zh": "带壳花生(生)",
+      "name_original": "帶殼花生(生)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1700201",
+      "name_zh": "冷冻带壳花生(熟)",
+      "name_original": "冷凍帶殼花生(熟)",
+      "state": "cooked",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1700301",
+      "name_zh": "黑金刚花生(生)",
+      "name_original": "黑金剛花生(生)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1705101",
+      "name_zh": "带膜花生仁(生)(1995年之前取样)",
+      "name_original": "帶膜花生仁(生)(1995年之前取樣)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1705201",
+      "name_zh": "去膜花生仁(生)",
+      "name_original": "去膜花生仁(生)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1705301",
+      "name_zh": "带膜花生仁(生)(2004年取样)",
+      "name_original": "帶膜花生仁(生)(2004年取樣)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1710101",
+      "name_zh": "红土带壳花生(熟)",
+      "name_original": "紅土帶殼花生(熟)",
+      "state": "cooked",
+      "match": "exact"
+    }
+  ],
+  "白菜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E3200102",
+      "name_zh": "蚵仔白菜(2022年取样)",
+      "name_original": "蚵仔白菜(2022年取樣)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200201",
+      "name_zh": "荷叶白菜",
+      "name_original": "荷葉白菜",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200301",
+      "name_zh": "葵扇白菜",
+      "name_original": "葵扇白菜",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200401",
+      "name_zh": "黑叶白菜(短梗)",
+      "name_original": "黑葉白菜(短梗)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200601",
+      "name_zh": "小白菜(土植)(1月取样)",
+      "name_original": "小白菜(土植)(1月取樣)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200602",
+      "name_zh": "小白菜(土植)(3月取样)",
+      "name_original": "小白菜(土植)(3月取樣)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200603",
+      "name_zh": "小白菜(土植)(4月取样)",
+      "name_original": "小白菜(土植)(4月取樣)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200604",
+      "name_zh": "小白菜(土植)(7月取样)",
+      "name_original": "小白菜(土植)(7月取樣)",
+      "state": "raw",
+      "match": "exact"
+    }
+  ],
+  "娃娃菜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E3300201",
+      "name_zh": "白菜芽",
+      "name_original": "白菜芽",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3800501",
+      "name_zh": "抱子芥菜",
+      "name_original": "抱子芥菜",
+      "state": "raw",
+      "match": "exact"
+    }
+  ],
+  "青椒": [
+    {
+      "source_code": "tfda",
+      "food_key": "E75001",
+      "name_zh": "甜椒平均值(青皮)",
+      "name_original": "甜椒平均值(青皮)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7500101",
+      "name_zh": "甜椒(青皮)",
+      "name_original": "甜椒(青皮)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7500102",
+      "name_zh": "小甜椒(青皮)",
+      "name_original": "小甜椒(青皮)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7500103",
+      "name_zh": "高山甜椒(青皮)",
+      "name_original": "高山甜椒(青皮)",
+      "state": "raw",
+      "match": "ilike"
+    }
+  ],
+  "韭菜": [
+    {
+      "source_code": "tfda",
+      "food_key": "R2800101",
+      "name_zh": "韭菜盒子",
+      "name_original": "韭菜盒子",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E2600101",
+      "name_zh": "韮菜花",
+      "name_original": "韮菜花",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R2200301",
+      "name_zh": "冷冻猪肉韭菜水饺",
+      "name_original": "冷凍豬肉韭菜水餃",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "莲藕": [
+    {
+      "source_code": "tfda",
+      "food_key": "B0900101",
+      "name_zh": "莲藕",
+      "name_original": "蓮藕",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0920101",
+      "name_zh": "莲藕粉",
+      "name_original": "蓮藕粉",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "Q6400201",
+      "name_zh": "莲藕糖",
+      "name_original": "蓮藕糖",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0900201",
+      "name_zh": "熟莲藕",
+      "name_original": "熟蓮藕",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0900202",
+      "name_zh": "熟莲藕切片(水煮)",
+      "name_original": "熟蓮藕切片(水煮)",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "油麦菜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E5300104",
+      "name_zh": "福山莴苣",
+      "name_original": "福山萵苣",
+      "state": "raw",
+      "match": "exact"
+    }
+  ],
+  "茄子": [
+    {
+      "source_code": "foundation",
+      "food_key": "2685577",
+      "name_zh": "茄子，生",
+      "name_original": "Eggplant, raw",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E5500101",
+      "name_zh": "龙葵",
+      "name_original": "龍葵",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7300101",
+      "name_zh": "长茄子",
+      "name_original": "長茄子",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7300201",
+      "name_zh": "圆茄子",
+      "name_original": "圓茄子",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7300202",
+      "name_zh": "圆茄子(2025年取样)",
+      "name_original": "圓茄子(2025年取樣)",
+      "state": "raw",
+      "match": "ilike"
+    }
+  ],
+  "香菇": [
+    {
+      "source_code": "foundation",
+      "food_key": "1999628",
+      "name_zh": "香菇",
+      "name_original": "Mushrooms, shiitake",
+      "state": null,
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0800101",
+      "name_zh": "香菇(大)",
+      "name_original": "香菇(大)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0800102",
+      "name_zh": "香菇(小)",
+      "name_original": "香菇(小)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G08001",
+      "name_zh": "香菇平均值",
+      "name_original": "香菇平均值",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4900201",
+      "name_zh": "香菇面筋罐头",
+      "name_original": "香菇麵筋罐頭",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0810101",
+      "name_zh": "干香菇",
+      "name_original": "乾香菇",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G1300101",
+      "name_zh": "杏香菇",
+      "name_original": "杏香菇",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4500301",
+      "name_zh": "腌渍香菇",
+      "name_original": "醃漬香菇",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "木耳": [
+    {
+      "source_code": "tfda",
+      "food_key": "G0100101",
+      "name_zh": "木耳",
+      "name_original": "木耳",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F1000101",
+      "name_zh": "葛仙米藻",
+      "name_original": "葛仙米藻",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0100201",
+      "name_zh": "冷冻木耳",
+      "name_original": "冷凍木耳",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G01101",
+      "name_zh": "干木耳平均值",
+      "name_original": "乾木耳平均值",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0110101",
+      "name_zh": "干木耳(红耳仔)",
+      "name_original": "乾木耳(紅耳仔)",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0110102",
+      "name_zh": "干木耳(黑耳仔)",
+      "name_original": "乾木耳(黑耳仔)",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0200101",
+      "name_zh": "银耳",
+      "name_original": "銀耳",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0210101",
+      "name_zh": "干银耳",
+      "name_original": "乾銀耳",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "苦瓜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E6500101",
+      "name_zh": "苦瓜(白皮)",
+      "name_original": "苦瓜(白皮)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6500201",
+      "name_zh": "苦瓜(青皮)",
+      "name_original": "苦瓜(青皮)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6500401",
+      "name_zh": "野苦瓜",
+      "name_original": "野苦瓜",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E9900901",
+      "name_zh": "木虌果",
+      "name_original": "木虌果",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6500301",
+      "name_zh": "珍珠苦瓜",
+      "name_original": "珍珠苦瓜",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E9200101",
+      "name_zh": "野苦瓜嫩梢",
+      "name_original": "野苦瓜嫩梢",
+      "state": "raw",
+      "match": "ilike"
+    }
+  ],
+  "冬瓜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E6200101",
+      "name_zh": "冬瓜",
+      "name_original": "冬瓜",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "O0702801",
+      "name_zh": "冬瓜茶",
+      "name_original": "冬瓜茶",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "N0900101",
+      "name_zh": "冬瓜糖砖",
+      "name_original": "冬瓜糖磚",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E62001",
+      "name_zh": "冬瓜平均值",
+      "name_original": "冬瓜平均值",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6200103",
+      "name_zh": "冬瓜(2022年取样)",
+      "name_original": "冬瓜(2022年取樣)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6200102",
+      "name_zh": "香芋冬瓜",
+      "name_original": "香芋冬瓜",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4401501",
+      "name_zh": "腌渍冬瓜",
+      "name_original": "醃漬冬瓜",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "山药": [
+    {
+      "source_code": "tfda",
+      "food_key": "B0100201",
+      "name_zh": "山药(二刺)",
+      "name_original": "山藥(二刺)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100204",
+      "name_zh": "山药(大刺)",
+      "name_original": "山藥(大刺)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100212",
+      "name_zh": "山药(青森)",
+      "name_original": "山藥(青森)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100213",
+      "name_zh": "山药(高田)",
+      "name_original": "山藥(高田)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100214",
+      "name_zh": "山药(白肉)",
+      "name_original": "山藥(白肉)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100208",
+      "name_zh": "山药(白皮削)",
+      "name_original": "山藥(白皮削)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100202",
+      "name_zh": "山药(大汕1号)",
+      "name_original": "山藥(大汕1號)",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100203",
+      "name_zh": "山药(大汕3号)",
+      "name_original": "山藥(大汕3號)",
+      "state": "raw",
+      "match": "ilike"
+    }
+  ],
+  "海带": [
+    {
+      "source_code": "tfda",
+      "food_key": "F0700101",
+      "name_zh": "海带卷",
+      "name_original": "海帶卷",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0700102",
+      "name_zh": "海带茸",
+      "name_original": "海帶茸",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0700103",
+      "name_zh": "海带梗",
+      "name_original": "海帶梗",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0700104",
+      "name_zh": "海带结",
+      "name_original": "海帶結",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0700105",
+      "name_zh": "海带丝",
+      "name_original": "海帶絲",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0800101",
+      "name_zh": "裙带菜",
+      "name_original": "裙帶菜",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F07001",
+      "name_zh": "海带平均值",
+      "name_original": "海帶平均值",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0710101",
+      "name_zh": "干海带",
+      "name_original": "乾海帶",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "红薯": [
+    {
+      "source_code": "sr",
+      "food_key": "168482",
+      "name_zh": "红薯，生，未加工",
+      "name_original": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400301",
+      "name_zh": "芋心甘𫉄",
+      "name_original": "芋心甘藷",
+      "state": "raw",
+      "match": "exact"
+    }
+  ],
+  "地瓜": [
+    {
+      "source_code": "sr",
+      "food_key": "168482",
+      "name_zh": "红薯，生，未加工",
+      "name_original": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400101",
+      "name_zh": "白皮甘𫉄",
+      "name_original": "白皮甘藷",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400201",
+      "name_zh": "菱角牛奶甘𫉄",
+      "name_original": "菱角牛奶甘藷",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400301",
+      "name_zh": "芋心甘𫉄",
+      "name_original": "芋心甘藷",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400401",
+      "name_zh": "红肉甘𫉄",
+      "name_original": "紅肉甘藷",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400501",
+      "name_zh": "金时甘𫉄",
+      "name_original": "金時甘藷",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400601",
+      "name_zh": "黄肉甘𫉄",
+      "name_original": "黃肉甘藷",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0600101",
+      "name_zh": "豆薯",
+      "name_original": "豆薯",
+      "state": "raw",
+      "match": "exact"
+    }
+  ],
+  "酸奶": [
+    {
+      "source_code": "foundation",
+      "food_key": "2647437",
+      "name_zh": "酸奶，原味，脱脂",
+      "name_original": "Yogurt, plain, nonfat",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2259793",
+      "name_zh": "酸奶，原味，全脂牛奶",
+      "name_original": "Yogurt, plain, whole milk",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2346387",
+      "name_zh": "酸奶油，全脂",
+      "name_original": "Cream, sour, full fat",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "330137",
+      "name_zh": "酸奶，希腊式，原味，脱脂",
+      "name_original": "Yogurt, Greek, plain, nonfat",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "330415",
+      "name_zh": "酸奶，希腊式，草莓，脱脂",
+      "name_original": "Yogurt, Greek, strawberry, nonfat",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2259794",
+      "name_zh": "酸奶，希腊式，原味，全脂牛奶",
+      "name_original": "Yogurt, Greek, plain, whole milk",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "牛奶": [
+    {
+      "source_code": "sr",
+      "food_key": "171265",
+      "name_zh": "全脂牛奶，乳脂 3.25%，添加维生素 D",
+      "name_original": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "state": null,
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0100101",
+      "name_zh": "高脂鲜乳",
+      "name_original": "高脂鮮乳",
+      "state": null,
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L01021",
+      "name_zh": "全脂鲜乳平均值",
+      "name_original": "全脂鮮乳平均值",
+      "state": null,
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0102101",
+      "name_zh": "全脂鲜乳(1月取样)",
+      "name_original": "全脂鮮乳(1月取樣)",
+      "state": null,
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0102102",
+      "name_zh": "全脂鲜乳(4月取样)",
+      "name_original": "全脂鮮乳(4月取樣)",
+      "state": null,
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0102103",
+      "name_zh": "全脂鲜乳(6月取样)",
+      "name_original": "全脂鮮乳(6月取樣)",
+      "state": null,
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0102104",
+      "name_zh": "全脂鲜乳(9月取样)",
+      "name_original": "全脂鮮乳(9月取樣)",
+      "state": null,
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0102105",
+      "name_zh": "全脂鲜乳(10月取样)",
+      "name_original": "全脂鮮乳(10月取樣)",
+      "state": null,
+      "match": "exact"
+    }
+  ],
+  "鲈鱼": [
+    {
+      "source_code": "tfda",
+      "food_key": "J04044",
+      "name_zh": "日本花鲈平均值",
+      "name_original": "日本花鱸平均值",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404401",
+      "name_zh": "日本花鲈(2月)",
+      "name_original": "日本花鱸(2月)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404402",
+      "name_zh": "日本花鲈((3月)",
+      "name_original": "日本花鱸((3月)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404403",
+      "name_zh": "日本花鲈((8月)",
+      "name_original": "日本花鱸((8月)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404404",
+      "name_zh": "日本花鲈((11月)",
+      "name_original": "日本花鱸((11月)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404405",
+      "name_zh": "日本花鲈((12月)",
+      "name_original": "日本花鱸((12月)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404501",
+      "name_zh": "日本花鲈(含皮)",
+      "name_original": "日本花鱸(含皮)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0409001",
+      "name_zh": "松鲷",
+      "name_original": "松鯛",
+      "state": "raw",
+      "match": "ilike"
+    }
+  ],
+  "鳕鱼": [
+    {
+      "source_code": "foundation",
+      "food_key": "2684444",
+      "name_zh": "鱼，鳕鱼，大西洋鳕，野生捕捞，生",
+      "name_original": "Fish, cod, Atlantic, wild caught, raw",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2747654",
+      "name_zh": "鳕鱼，太平洋或阿拉斯加，冷冻，野生捕捞",
+      "name_original": "Cod, Pacific or Alaskan, frozen, wild caught",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0600101",
+      "name_zh": "圆鳕鱼鳃肉",
+      "name_original": "圓鱈魚鰓肉",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R6100501",
+      "name_zh": "冷冻鳕鱼丸",
+      "name_original": "冷凍鱈魚丸",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R7500701",
+      "name_zh": "圆鳕鱼卵(加工)",
+      "name_original": "圓鱈魚卵(加工)",
+      "state": null,
+      "match": "ilike"
+    }
+  ],
+  "虾": [
+    {
+      "source_code": "tfda",
+      "food_key": "J2100301",
+      "name_zh": "东方异腕虾",
+      "name_original": "東方異腕蝦",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J2100601",
+      "name_zh": "相模后海螯虾",
+      "name_original": "相模後海螯蝦",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J2101601",
+      "name_zh": "螳螂虾",
+      "name_original": "螳螂蝦",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J2300101",
+      "name_zh": "虾皮",
+      "name_original": "蝦皮",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J2300201",
+      "name_zh": "虾米",
+      "name_original": "蝦米",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "P0900301",
+      "name_zh": "虾油",
+      "name_original": "蝦油",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "P1004701",
+      "name_zh": "虾酱",
+      "name_original": "蝦醬",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J2500201",
+      "name_zh": "蛙形蟹",
+      "name_original": "蛙形蟹",
+      "state": "raw",
+      "match": "ilike"
+    }
+  ],
+  "花生": [
+    {
+      "source_code": "sr",
+      "food_key": "172430",
+      "name_zh": "花生，生，各品种",
+      "name_original": "Peanuts, all types, raw",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1700301",
+      "name_zh": "黑金刚花生(生)",
+      "name_original": "黑金剛花生(生)",
+      "state": "raw",
+      "match": "exact"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2515376",
+      "name_zh": "花生，生",
+      "name_original": "Peanuts, raw",
+      "state": "raw",
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "Q2104101",
+      "name_zh": "豆花(花生)",
+      "name_original": "豆花(花生)",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "1750348",
+      "name_zh": "花生油",
+      "name_original": "Oil, peanut",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1720101",
+      "name_zh": "花生粉",
+      "name_original": "花生粉",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "M1600101",
+      "name_zh": "花生油",
+      "name_original": "花生油",
+      "state": null,
+      "match": "ilike"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "P1300901",
+      "name_zh": "花生酱",
+      "name_original": "花生醬",
+      "state": null,
+      "match": "ilike"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "table_counts_before": [
+    10430,
+    10430,
+    896415
+  ],
+  "table_counts_after": [
+    10430,
+    10430,
+    896415
+  ],
+  "reimport_statuses": {
+    "sr": "skipped",
+    "foundation": "skipped",
+    "tfda": "skipped"
+  },
+  "search_assertions": {
+    "米饭": [
+      [
+        "sr",
+        "168878"
+      ],
+      [
+        "tfda",
+        "A0550601"
+      ]
+    ],
+    "米飯": [
+      [
+        "sr",
+        "168878"
+      ]
+    ],
+    "生米": [
+      [
+        "sr",
+        "168877"
+      ]
+    ],
+    "西红柿": [
+      [
+        "sr",
+        "170457"
+      ]
+    ],
+    "西紅柿": [
+      [
+        "sr",
+        "170457"
+      ]
+    ],
+    "tudou": [
+      [
+        "sr",
+        "170026"
+      ]
+    ],
+    "Potatoes, flesh and skin, raw": [
+      [
+        "sr",
+        "170026"
+      ]
+    ]
+  },
+  "food_states": [
+    [
+      "sr",
+      "168877",
+      "raw"
+    ],
+    [
+      "sr",
+      "168878",
+      "cooked"
+    ],
+    [
+      "tfda",
+      "A0550601",
+      "cooked"
+    ]
+  ],
+  "observations": 896415,
+  "traceable_observations": 896415
+}

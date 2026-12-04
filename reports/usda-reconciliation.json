@@ -1,0 +1,200 @@
+{
+  "ok": true,
+  "sources": {
+    "sr": "FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+    "foundation": "FoodData_Central_foundation_food_json_2026-10-29.zip"
+  },
+  "counts": {
+    "official": {
+      "sr": 644125,
+      "foundation": 22138
+    },
+    "database": {
+      "sr": 644125,
+      "foundation": 22138
+    },
+    "absent_amount": {
+      "official": {
+        "sr": 0,
+        "foundation": 30
+      },
+      "database": {
+        "sr": 0,
+        "foundation": 30
+      }
+    },
+    "matched": 666263,
+    "missing": 0,
+    "extra": 0,
+    "mismatched": 0,
+    "duplicate_official": 0,
+    "duplicate_conflict": 0,
+    "duplicate_database": 0
+  },
+  "samples": [
+    {
+      "fdc_id": 168877,
+      "name": "生米",
+      "official": 95,
+      "database": 95,
+      "matched": 95,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 168878,
+      "name": "熟米饭",
+      "official": 91,
+      "database": 91,
+      "matched": 91,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 171287,
+      "name": "鸡蛋",
+      "official": 134,
+      "database": 134,
+      "matched": 134,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 171077,
+      "name": "鸡胸肉",
+      "official": 129,
+      "database": 129,
+      "matched": 129,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 168249,
+      "name": "猪肉",
+      "official": 118,
+      "database": 118,
+      "matched": 118,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 171790,
+      "name": "牛肉",
+      "official": 102,
+      "database": 102,
+      "matched": 102,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 171265,
+      "name": "牛奶",
+      "official": 113,
+      "database": 113,
+      "matched": 113,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 172449,
+      "name": "豆腐",
+      "official": 91,
+      "database": 91,
+      "matched": 91,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 170379,
+      "name": "西兰花",
+      "official": 116,
+      "database": 116,
+      "matched": 116,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 168462,
+      "name": "菠菜",
+      "official": 105,
+      "database": 105,
+      "matched": 105,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 170457,
+      "name": "番茄",
+      "official": 108,
+      "database": 108,
+      "matched": 108,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 171688,
+      "name": "苹果",
+      "official": 104,
+      "database": 104,
+      "matched": 104,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 173944,
+      "name": "香蕉",
+      "official": 108,
+      "database": 108,
+      "matched": 108,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 168482,
+      "name": "红薯",
+      "official": 116,
+      "database": 116,
+      "matched": 116,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 169705,
+      "name": "燕麦",
+      "official": 65,
+      "database": 65,
+      "matched": 65,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    },
+    {
+      "fdc_id": 172430,
+      "name": "花生",
+      "official": 91,
+      "database": 91,
+      "matched": 91,
+      "missing": 0,
+      "mismatched": 0,
+      "absent": false
+    }
+  ],
+  "absent_samples": [],
+  "mismatch_examples": [],
+  "missing_examples": [],
+  "extra_examples": []
+}

@@ -1,0 +1,19 @@
+{
+  "source": "TFDA 8543",
+  "snapshot": "2026-12-04",
+  "sha256": "9aeb0cdbefad3f82be9b4089f044c8d0bc087a6b7453ba96832d126ff6ea3aa1",
+  "official_rows": 230152,
+  "matched_rows": 230152,
+  "mismatched_rows": 0,
+  "unexpected_rows": 0,
+  "missing_rows": 0,
+  "sample_matches": {
+    "A0550601": 104,
+    "E5000101": 104,
+    "R4700901": 104,
+    "R4701201": 104,
+    "R5000101": 104
+  },
+  "passed": true,
+  "examples": []
+}

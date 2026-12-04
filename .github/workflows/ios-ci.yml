@@ -1,0 +1,45 @@
+name: LayLife iOS CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ios:
+    name: Xcode build, Swift tests, and unsigned IPA
+    runs-on: macos-15-intel
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Build and test LayLife
+        run: bash Build/build_ios.sh
+
+      - name: Upload build logs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: xcode-build-logs
+          path: build-output/logs/
+          if-no-files-found: warn
+
+      - name: Verify IPA and checksum
+        working-directory: release
+        run: shasum -a 256 -c LayLife-unsigned.ipa.sha256
+
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v7
+        with:
+          name: LayLife-unsigned-ipa
+          if-no-files-found: error
+          path: |
+            release/LayLife-unsigned.ipa
+            release/LayLife-unsigned.ipa.sha256

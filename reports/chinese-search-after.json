@@ -1,0 +1,1811 @@
+{
+  "米饭": [
+    {
+      "source_code": "sr",
+      "food_key": "168878",
+      "name": "强化长粒白米，熟",
+      "state": "cooked",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0550601",
+      "name": "白饭",
+      "state": "cooked",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R0300201",
+      "name": "糯米饭团",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "白饭": [
+    {
+      "source_code": "sr",
+      "food_key": "168878",
+      "name": "强化长粒白米，熟",
+      "state": "cooked",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0550601",
+      "name": "白饭",
+      "state": "cooked",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "生米": [
+    {
+      "source_code": "sr",
+      "food_key": "168877",
+      "name": "强化长粒白米，生",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0500801",
+      "name": "黑籼糯糙米",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0500802",
+      "name": "黑籼糯糙米(2025年取样)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "大米": [
+    {
+      "source_code": "sr",
+      "food_key": "168877",
+      "name": "强化长粒白米，生",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "790214",
+      "name": "未强化白大米粉",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    }
+  ],
+  "小米": [
+    {
+      "source_code": "tfda",
+      "food_key": "A0200101",
+      "name": "小米",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2779257",
+      "name": "小米，膨化",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2779243",
+      "name": "小米，膨化，有机",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0200102",
+      "name": "小米(2025年取样)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2779260",
+      "name": "小米粉，预糊化，有机",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0200201",
+      "name": "糯小米",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2779265",
+      "name": "预糊化小米粉",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    }
+  ],
+  "燕麦": [
+    {
+      "source_code": "sr",
+      "food_key": "169705",
+      "name": "燕麦",
+      "state": null,
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0800101",
+      "name": "燕麦",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2779253",
+      "name": "燕麦，膨化",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "A0810101",
+      "name": "燕麦片",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R1500101",
+      "name": "燕麦奶",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2346397",
+      "name": "燕麦，全谷物，钢切",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2346396",
+      "name": "燕麦，全谷物，压片，老式",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2261421",
+      "name": "燕麦粉，全谷物",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    }
+  ],
+  "鸡蛋": [
+    {
+      "source_code": "sr",
+      "food_key": "171287",
+      "name": "鸡蛋，全蛋，生",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "K0100101",
+      "name": "鸡蛋(白壳)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "K0100102",
+      "name": "鸡蛋(黄壳)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R2000701",
+      "name": "鸡蛋面",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "K0100401",
+      "name": "鸡蛋(高DHA)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "323793",
+      "name": "鸡蛋，蛋清，干燥",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "329490",
+      "name": "鸡蛋，全蛋，干燥",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "329716",
+      "name": "鸡蛋，蛋黄，干燥",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    }
+  ],
+  "鸡胸肉": [
+    {
+      "source_code": "sr",
+      "food_key": "171077",
+      "name": "去皮去骨鸡胸肉，生",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2759004",
+      "name": "午餐肉，鸡胸肉，切片",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "I0402401",
+      "name": "去皮清肉(土鸡)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "I0402402",
+      "name": "去皮清肉(肉鸡)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "牛肉": [
+    {
+      "source_code": "sr",
+      "food_key": "171790",
+      "name": "碎牛肉，95% 瘦肉，生",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "P1000201",
+      "name": "牛肉酱",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5200101",
+      "name": "片状肉干(牛肉)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5100201",
+      "name": "切片火腿(牛肉)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R2800401",
+      "name": "牛肉馅饼",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5300101",
+      "name": "牛肉香肠",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2727573",
+      "name": "牛肉，里脊牛排，生",
+      "state": "raw",
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2758991",
+      "name": "博洛尼亚香肠，牛肉",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    }
+  ],
+  "猪肉": [
+    {
+      "source_code": "sr",
+      "food_key": "168249",
+      "name": "猪里脊，分离瘦肉，生",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5200201",
+      "name": "片状肉干(猪肉)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5200301",
+      "name": "条状肉干(猪肉)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5600101",
+      "name": "猪肉脯",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5600201",
+      "name": "猪肉酥",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5100301",
+      "name": "切片火腿(猪肉)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5100601",
+      "name": "条状火腿(猪肉)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R2201401",
+      "name": "猪肉锅贴",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "豆腐": [
+    {
+      "source_code": "sr",
+      "food_key": "172449",
+      "name": "软豆腐，硫酸钙与氯化镁凝固",
+      "state": null,
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4700401",
+      "name": "豆腐皮",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4700901",
+      "name": "传统豆腐",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4700902",
+      "name": "传统豆腐(2022年取样)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4701001",
+      "name": "冷冻豆腐",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4701201",
+      "name": "嫩豆腐",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "K0150301",
+      "name": "蒸蛋(市售)",
+      "state": "cooked",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4700801",
+      "name": "百页豆腐",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "豆浆": [
+    {
+      "source_code": "tfda",
+      "food_key": "R5000101",
+      "name": "豆浆",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "H1150201",
+      "name": "豆浆(无糖)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5010101",
+      "name": "豆浆粉",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5000501",
+      "name": "豆浆优酪乳",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2257044",
+      "name": "豆浆，加糖，原味，冷藏",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "1999630",
+      "name": "豆浆，未加糖，原味，常温",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R5000301",
+      "name": "咸豆浆",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "H1150301",
+      "name": "全豆豆浆",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "菠菜": [
+    {
+      "source_code": "sr",
+      "food_key": "168462",
+      "name": "菠菜，生",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E5000101",
+      "name": "菠菜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "1999632",
+      "name": "菠菜，幼嫩",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "1999633",
+      "name": "菠菜，成熟",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R2000501",
+      "name": "菠菜面",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E5000201",
+      "name": "菠菜(叶)(有机)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E5000301",
+      "name": "冷冻菠菜",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "西兰花": [
+    {
+      "source_code": "tfda",
+      "food_key": "E5800402",
+      "name": "青花菜(2021年取样)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "sr",
+      "food_key": "170379",
+      "name": "西兰花，生",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "747447",
+      "name": "西兰花，生",
+      "state": "raw",
+      "source_title": "FoodData Central Foundation Foods"
+    }
+  ],
+  "西红柿": [
+    {
+      "source_code": "sr",
+      "food_key": "170457",
+      "name": "红色成熟番茄，生，全年均值",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E74001",
+      "name": "大番茄平均值(红色系)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E74003",
+      "name": "大番茄平均值(绿色系)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E74004",
+      "name": "小番茄平均值(红色系)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400101",
+      "name": "牛番茄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400102",
+      "name": "红番茄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400103",
+      "name": "桃太郎番茄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400201",
+      "name": "黄番茄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "番茄": [
+    {
+      "source_code": "sr",
+      "food_key": "170457",
+      "name": "红色成熟番茄，生，全年均值",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2685582",
+      "name": "番茄泥，罐装",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "747693",
+      "name": "番茄沙司，餐厅",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "333281",
+      "name": "番茄，罐装，红色，成熟，切丁",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2685579",
+      "name": "番茄酱汁，罐装，加盐",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2685580",
+      "name": "番茄膏，罐装，未加盐",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400101",
+      "name": "牛番茄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7400102",
+      "name": "红番茄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "黄瓜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E6400101",
+      "name": "胡瓜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0410401",
+      "name": "大黄鱼",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0410501",
+      "name": "小黄鱼(去皮)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0410601",
+      "name": "小黄鱼(含皮)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2346406",
+      "name": "黄瓜，带皮，生",
+      "state": "raw",
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6400201",
+      "name": "花胡瓜(有机)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4401601",
+      "name": "腌渍花胡瓜",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6400301",
+      "name": "水果小胡瓜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "胡萝卜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E0200101",
+      "name": "胡萝卜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2258586",
+      "name": "胡萝卜，成熟，生",
+      "state": "raw",
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2258587",
+      "name": "胡萝卜，迷你，生",
+      "state": "raw",
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E02001",
+      "name": "胡萝卜平均值",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "746764",
+      "name": "胡萝卜，冷冻，未制备",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E0200201",
+      "name": "黄胡萝卜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E0200301",
+      "name": "冷冻胡萝卜",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "O0703001",
+      "name": "维生素强化饮料(胡萝卜素)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "土豆": [
+    {
+      "source_code": "tfda",
+      "food_key": "B0700201",
+      "name": "马铃薯",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "sr",
+      "food_key": "170026",
+      "name": "马铃薯，肉和皮，生",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1700101",
+      "name": "带壳花生(生)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1700201",
+      "name": "冷冻带壳花生(熟)",
+      "state": "cooked",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1700301",
+      "name": "黑金刚花生(生)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1705101",
+      "name": "带膜花生仁(生)(1995年之前取样)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1705201",
+      "name": "去膜花生仁(生)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1705301",
+      "name": "带膜花生仁(生)(2004年取样)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "白菜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E3300104",
+      "name": "包心白菜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200102",
+      "name": "蚵仔白菜(2022年取样)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200201",
+      "name": "荷叶白菜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200301",
+      "name": "葵扇白菜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200401",
+      "name": "黑叶白菜(短梗)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200601",
+      "name": "小白菜(土植)(1月取样)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200602",
+      "name": "小白菜(土植)(3月取样)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3200603",
+      "name": "小白菜(土植)(4月取样)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "娃娃菜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E3300201",
+      "name": "白菜芽",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E3800501",
+      "name": "抱子芥菜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "青椒": [
+    {
+      "source_code": "tfda",
+      "food_key": "E7500101",
+      "name": "甜椒(青皮)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E75001",
+      "name": "甜椒平均值(青皮)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7500102",
+      "name": "小甜椒(青皮)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7500103",
+      "name": "高山甜椒(青皮)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "韭菜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E2600201",
+      "name": "韮菜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R2800101",
+      "name": "韭菜盒子",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E2600101",
+      "name": "韮菜花",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R2200301",
+      "name": "冷冻猪肉韭菜水饺",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "莲藕": [
+    {
+      "source_code": "tfda",
+      "food_key": "B0900101",
+      "name": "莲藕",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0920101",
+      "name": "莲藕粉",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "Q6400201",
+      "name": "莲藕糖",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0900201",
+      "name": "熟莲藕",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0900202",
+      "name": "熟莲藕切片(水煮)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "油麦菜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E5300104",
+      "name": "福山莴苣",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "茄子": [
+    {
+      "source_code": "foundation",
+      "food_key": "2685577",
+      "name": "茄子，生",
+      "state": "raw",
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E5500101",
+      "name": "龙葵",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7300101",
+      "name": "长茄子",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7300201",
+      "name": "圆茄子",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E7300202",
+      "name": "圆茄子(2025年取样)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "香菇": [
+    {
+      "source_code": "foundation",
+      "food_key": "1999628",
+      "name": "香菇",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0800101",
+      "name": "香菇(大)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0800102",
+      "name": "香菇(小)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G08001",
+      "name": "香菇平均值",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4900201",
+      "name": "香菇面筋罐头",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0810101",
+      "name": "干香菇",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G1300101",
+      "name": "杏香菇",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4500301",
+      "name": "腌渍香菇",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "木耳": [
+    {
+      "source_code": "tfda",
+      "food_key": "G0100101",
+      "name": "木耳",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F1000101",
+      "name": "葛仙米藻",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0100201",
+      "name": "冷冻木耳",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G01101",
+      "name": "干木耳平均值",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0110101",
+      "name": "干木耳(红耳仔)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0110102",
+      "name": "干木耳(黑耳仔)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0200101",
+      "name": "银耳",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "G0210101",
+      "name": "干银耳",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "苦瓜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E6500101",
+      "name": "苦瓜(白皮)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6500201",
+      "name": "苦瓜(青皮)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6500401",
+      "name": "野苦瓜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E9900901",
+      "name": "木虌果",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6500301",
+      "name": "珍珠苦瓜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E9200101",
+      "name": "野苦瓜嫩梢",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "冬瓜": [
+    {
+      "source_code": "tfda",
+      "food_key": "E6200101",
+      "name": "冬瓜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "O0702801",
+      "name": "冬瓜茶",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "N0900101",
+      "name": "冬瓜糖砖",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E62001",
+      "name": "冬瓜平均值",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6200103",
+      "name": "冬瓜(2022年取样)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "E6200102",
+      "name": "香芋冬瓜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R4401501",
+      "name": "腌渍冬瓜",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "山药": [
+    {
+      "source_code": "tfda",
+      "food_key": "B0100201",
+      "name": "山药(二刺)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100204",
+      "name": "山药(大刺)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100212",
+      "name": "山药(青森)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100213",
+      "name": "山药(高田)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100214",
+      "name": "山药(白肉)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100208",
+      "name": "山药(白皮削)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100202",
+      "name": "山药(大汕1号)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0100203",
+      "name": "山药(大汕3号)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "海带": [
+    {
+      "source_code": "tfda",
+      "food_key": "F0700101",
+      "name": "海带卷",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0700102",
+      "name": "海带茸",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0700103",
+      "name": "海带梗",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0700104",
+      "name": "海带结",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0700105",
+      "name": "海带丝",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0800101",
+      "name": "裙带菜",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F07001",
+      "name": "海带平均值",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "F0710101",
+      "name": "干海带",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "红薯": [
+    {
+      "source_code": "tfda",
+      "food_key": "B0400401",
+      "name": "红肉甘𫉄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "sr",
+      "food_key": "168482",
+      "name": "红薯，生，未加工",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400301",
+      "name": "芋心甘𫉄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "地瓜": [
+    {
+      "source_code": "tfda",
+      "food_key": "B0400401",
+      "name": "红肉甘𫉄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "sr",
+      "food_key": "168482",
+      "name": "红薯，生，未加工",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400101",
+      "name": "白皮甘𫉄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400201",
+      "name": "菱角牛奶甘𫉄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400301",
+      "name": "芋心甘𫉄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400501",
+      "name": "金时甘𫉄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0400601",
+      "name": "黄肉甘𫉄",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "B0600101",
+      "name": "豆薯",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "酸奶": [
+    {
+      "source_code": "foundation",
+      "food_key": "2647437",
+      "name": "酸奶，原味，脱脂",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2259793",
+      "name": "酸奶，原味，全脂牛奶",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2346387",
+      "name": "酸奶油，全脂",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "330137",
+      "name": "酸奶，希腊式，原味，脱脂",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "330415",
+      "name": "酸奶，希腊式，草莓，脱脂",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2259794",
+      "name": "酸奶，希腊式，原味，全脂牛奶",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    }
+  ],
+  "牛奶": [
+    {
+      "source_code": "sr",
+      "food_key": "171265",
+      "name": "全脂牛奶，乳脂 3.25%，添加维生素 D",
+      "state": null,
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0100101",
+      "name": "高脂鲜乳",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L01021",
+      "name": "全脂鲜乳平均值",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0102101",
+      "name": "全脂鲜乳(1月取样)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0102102",
+      "name": "全脂鲜乳(4月取样)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0102103",
+      "name": "全脂鲜乳(6月取样)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0102104",
+      "name": "全脂鲜乳(9月取样)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "L0102105",
+      "name": "全脂鲜乳(10月取样)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "鲈鱼": [
+    {
+      "source_code": "tfda",
+      "food_key": "J04044",
+      "name": "日本花鲈平均值",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404401",
+      "name": "日本花鲈(2月)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404402",
+      "name": "日本花鲈((3月)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404403",
+      "name": "日本花鲈((8月)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404404",
+      "name": "日本花鲈((11月)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404405",
+      "name": "日本花鲈((12月)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0404501",
+      "name": "日本花鲈(含皮)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0409001",
+      "name": "松鲷",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "鳕鱼": [
+    {
+      "source_code": "foundation",
+      "food_key": "2684444",
+      "name": "鱼，鳕鱼，大西洋鳕，野生捕捞，生",
+      "state": "raw",
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2747654",
+      "name": "鳕鱼，太平洋或阿拉斯加，冷冻，野生捕捞",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J0600101",
+      "name": "圆鳕鱼鳃肉",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R6100501",
+      "name": "冷冻鳕鱼丸",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "R7500701",
+      "name": "圆鳕鱼卵(加工)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "虾": [
+    {
+      "source_code": "tfda",
+      "food_key": "J2100301",
+      "name": "东方异腕虾",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J2100601",
+      "name": "相模后海螯虾",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J2101601",
+      "name": "螳螂虾",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J2300101",
+      "name": "虾皮",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J2300201",
+      "name": "虾米",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "P0900301",
+      "name": "虾油",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "P1004701",
+      "name": "虾酱",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "J2500201",
+      "name": "蛙形蟹",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    }
+  ],
+  "花生": [
+    {
+      "source_code": "sr",
+      "food_key": "172430",
+      "name": "花生，生，各品种",
+      "state": "raw",
+      "source_title": "FoodData Central SR Legacy"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1700301",
+      "name": "黑金刚花生(生)",
+      "state": "raw",
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "2515376",
+      "name": "花生，生",
+      "state": "raw",
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "Q2104101",
+      "name": "豆花(花生)",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "foundation",
+      "food_key": "1750348",
+      "name": "花生油",
+      "state": null,
+      "source_title": "FoodData Central Foundation Foods"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "C1720101",
+      "name": "花生粉",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "M1600101",
+      "name": "花生油",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    },
+    {
+      "source_code": "tfda",
+      "food_key": "P1300901",
+      "name": "花生酱",
+      "state": null,
+      "source_title": "食品營養成分資料庫"
+    }
+  ]
+}

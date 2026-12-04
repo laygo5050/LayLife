@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laylife"
+version = "0.1.0"
+description = "LayLife database build and migrations"
+requires-python = ">=3.11"
+dependencies = [
+    "psycopg[binary]>=3.2,<4",
+    "SQLAlchemy>=2,<3",
+    "alembic>=1.13,<2",
+    "opencc-python-reimplemented",
+    "pypinyin",
+    "httpx",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+api = ["fastapi", "uvicorn"]
+
+[project.scripts]
+laylife = "laylife.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["laylife*", "adapters*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+laylife = ["sql/*.sql"]

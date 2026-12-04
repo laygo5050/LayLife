@@ -1,0 +1,21 @@
+Test Suite 'All tests' started at 2026-12-04 11:09:42.480
+Test Suite 'debug.xctest' started at 2026-12-04 11:09:42.505
+Test Suite 'DiaryTests' started at 2026-12-04 11:09:42.505
+Test Case 'DiaryTests.testInvalidPortionAndUntrustedAddressAreRejected' started at 2026-12-04 11:09:42.505
+Test Case 'DiaryTests.testInvalidPortionAndUntrustedAddressAreRejected' passed (0.011 seconds)
+Test Case 'DiaryTests.testLiveApiReportRecomputesOneDay' started at 2026-12-04 11:09:42.516
+Test Case 'DiaryTests.testLiveApiReportRecomputesOneDay' passed (0.008 seconds)
+Test Case 'DiaryTests.testMeasuredZeroAndMissingRemainDistinct' started at 2026-12-04 11:09:42.524
+Test Case 'DiaryTests.testMeasuredZeroAndMissingRemainDistinct' passed (0.104 seconds)
+Test Case 'DiaryTests.testSnapshotRoundTripAndDeletion' started at 2026-12-04 11:09:42.628
+Test Case 'DiaryTests.testSnapshotRoundTripAndDeletion' passed (0.016 seconds)
+Test Suite 'DiaryTests' passed at 2026-12-04 11:09:42.644
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.139 (0.139) seconds
+Test Suite 'debug.xctest' passed at 2026-12-04 11:09:42.644
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.139 (0.139) seconds
+Test Suite 'All tests' passed at 2026-12-04 11:09:42.644
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.139 (0.139) seconds
+◇ Test run started.
+↳ Testing Library Version: 6.2.4 (5ee435b15ad40ec)
+↳ Target Platform: x86_64-unknown-linux-gnu
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

@@ -1,0 +1,178 @@
+{
+  "entries": [
+    {
+      "source_code": "tfda",
+      "food_key": "A0550601",
+      "grams": 150,
+      "snapshot": {
+        "food": {
+          "source_code": "tfda",
+          "food_key": "A0550601",
+          "name": "白饭",
+          "state": "cooked",
+          "source_title": "食品營養成分資料庫"
+        },
+        "version": "2026-12-04",
+        "official_url": "https://data.fda.gov.tw/data/opendata/export/20/csv",
+        "nutrients": [
+          {
+            "key": "energy",
+            "label": "熱量",
+            "unit": "kcal",
+            "per_100g": "183",
+            "source_nutrient_code": "tw:熱量:kcal"
+          },
+          {
+            "key": "protein",
+            "label": "粗蛋白",
+            "unit": "g",
+            "per_100g": "3.1",
+            "source_nutrient_code": "tw:粗蛋白:g"
+          },
+          {
+            "key": "fat",
+            "label": "粗脂肪",
+            "unit": "g",
+            "per_100g": "0.3",
+            "source_nutrient_code": "tw:粗脂肪:g"
+          },
+          {
+            "key": "carbohydrate",
+            "label": "總碳水化合物",
+            "unit": "g",
+            "per_100g": "41.0",
+            "source_nutrient_code": "tw:總碳水化合物:g"
+          }
+        ]
+      }
+    },
+    {
+      "source_code": "sr",
+      "food_key": "171077",
+      "grams": 100,
+      "snapshot": {
+        "food": {
+          "source_code": "sr",
+          "food_key": "171077",
+          "name": "去皮去骨鸡胸肉，生",
+          "state": "raw",
+          "source_title": "FoodData Central SR Legacy"
+        },
+        "version": "2018-04",
+        "official_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+        "nutrients": [
+          {
+            "key": "energy",
+            "label": "Energy",
+            "unit": "kcal",
+            "per_100g": "120",
+            "source_nutrient_code": "usda:1008"
+          },
+          {
+            "key": "protein",
+            "label": "Protein",
+            "unit": "g",
+            "per_100g": "22.5",
+            "source_nutrient_code": "usda:1003"
+          },
+          {
+            "key": "fat",
+            "label": "Total lipid (fat)",
+            "unit": "g",
+            "per_100g": "2.62",
+            "source_nutrient_code": "usda:1004"
+          },
+          {
+            "key": "carbohydrate",
+            "label": "Carbohydrate, by difference",
+            "unit": "g",
+            "per_100g": "0",
+            "source_nutrient_code": "usda:1005"
+          }
+        ]
+      }
+    },
+    {
+      "source_code": "sr",
+      "food_key": "170379",
+      "grams": 100,
+      "snapshot": {
+        "food": {
+          "source_code": "sr",
+          "food_key": "170379",
+          "name": "西兰花，生",
+          "state": "raw",
+          "source_title": "FoodData Central SR Legacy"
+        },
+        "version": "2018-04",
+        "official_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+        "nutrients": [
+          {
+            "key": "energy",
+            "label": "Energy",
+            "unit": "kcal",
+            "per_100g": "34",
+            "source_nutrient_code": "usda:1008"
+          },
+          {
+            "key": "protein",
+            "label": "Protein",
+            "unit": "g",
+            "per_100g": "2.82",
+            "source_nutrient_code": "usda:1003"
+          },
+          {
+            "key": "fat",
+            "label": "Total lipid (fat)",
+            "unit": "g",
+            "per_100g": "0.37",
+            "source_nutrient_code": "usda:1004"
+          },
+          {
+            "key": "carbohydrate",
+            "label": "Carbohydrate, by difference",
+            "unit": "g",
+            "per_100g": "6.64",
+            "source_nutrient_code": "usda:1005"
+          }
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "energy": "428.5",
+    "protein": "29.97",
+    "fat": "3.44",
+    "carbohydrate": "68.14"
+  },
+  "search_top_five": {
+    "韭菜": [
+      "E2600201",
+      "R2800101",
+      "E2600101",
+      "R2200301"
+    ],
+    "土豆": [
+      "B0700201",
+      "170026",
+      "C1700101",
+      "C1700201",
+      "C1700301"
+    ],
+    "生鸡胸肉": [
+      "171077"
+    ],
+    "米饭": [
+      "168878",
+      "A0550601",
+      "R0300201"
+    ],
+    "大白菜": [
+      "E3300104",
+      "E33001",
+      "E3300101",
+      "E3300102",
+      "E3300105"
+    ]
+  }
+}

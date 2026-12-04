@@ -1,0 +1,425 @@
+fdc_id	name_zh	source_name	method
+321358	鹰嘴豆泥，市售	Hummus, commercial	ai_translation_grok_4.7_high_fast
+321360	葡萄番茄，生	Tomatoes, grape, raw	ai_translation_grok_4.7_high_fast
+321611	青刀豆，罐装，常规包装，沥干固形物	Beans, snap, green, canned, regular pack, drained solids	ai_translation_grok_4.7_high_fast
+323121	法兰克福香肠，牛肉，未加热	Frankfurter, beef, unheated	ai_translation_grok_4.7_high_fast
+323294	坚果，杏仁，干烤，加盐	Nuts, almonds, dry roasted, with salt added	ai_translation_grok_4.7_high_fast
+323505	羽衣甘蓝，生	Kale, raw	ai_translation_grok_4.7_high_fast
+323604	鸡蛋，全蛋，生，冷冻，巴氏杀菌	Egg, whole, raw, frozen, pasteurized	ai_translation_grok_4.7_high_fast
+323697	鸡蛋，蛋清，生，冷冻，巴氏杀菌	Egg, white, raw, frozen, pasteurized	ai_translation_grok_4.7_high_fast
+323793	鸡蛋，蛋清，干燥	Egg, white, dried	ai_translation_grok_4.7_high_fast
+324317	洋葱圈，裹面包屑，预油炸，冷冻，制备，烤箱加热	Onion rings, breaded, par fried, frozen, prepared, heated in oven	ai_translation_grok_4.7_high_fast
+324653	腌黄瓜，莳萝或犹太洁食莳萝	Pickles, cucumber, dill or kosher dill	ai_translation_grok_4.7_high_fast
+325036	帕玛森干酪，磨碎	Cheese, parmesan, grated	ai_translation_grok_4.7_high_fast
+325198	干酪，巴氏杀菌再制，美式，维生素D强化	Cheese, pasteurized process, American, vitamin D fortified	ai_translation_grok_4.7_high_fast
+325287	葡萄柚汁，白肉，罐装或瓶装，未加糖	Grapefruit juice, white, canned or bottled, unsweetened	ai_translation_grok_4.7_high_fast
+325430	黄肉桃，生	Peaches, yellow, raw	ai_translation_grok_4.7_high_fast
+325524	葵花籽仁，干烤，加盐	Seeds, sunflower seed kernels, dry roasted, with salt added	ai_translation_grok_4.7_high_fast
+326196	羽衣甘蓝，冷冻，煮熟，水煮，沥干，不加盐	Kale, frozen, cooked, boiled, drained, without salt	ai_translation_grok_4.7_high_fast
+326698	芥末，调制，黄色	Mustard, prepared, yellow	ai_translation_grok_4.7_high_fast
+327046	猕猴桃，绿肉，生	Kiwifruit, green, raw	ai_translation_grok_4.7_high_fast
+327357	油桃，生	Nectarines, raw	ai_translation_grok_4.7_high_fast
+328637	切达干酪	Cheese, cheddar	ai_translation_grok_4.7_high_fast
+328841	农家干酪，低脂，2%乳脂	Cheese, cottage, lowfat, 2% milkfat	ai_translation_grok_4.7_high_fast
+329370	马苏里拉干酪，低水分，部分脱脂	Cheese, mozzarella, low moisture, part-skim	ai_translation_grok_4.7_high_fast
+329490	鸡蛋，全蛋，干燥	Egg, whole, dried	ai_translation_grok_4.7_high_fast
+329596	鸡蛋，蛋黄，生，冷冻，巴氏杀菌	Egg, yolk, raw, frozen, pasteurized	ai_translation_grok_4.7_high_fast
+329716	鸡蛋，蛋黄，干燥	Egg, yolk, dried	ai_translation_grok_4.7_high_fast
+330137	酸奶，希腊式，原味，脱脂	Yogurt, Greek, plain, nonfat	ai_translation_grok_4.7_high_fast
+330415	酸奶，希腊式，草莓，脱脂	Yogurt, Greek, strawberry, nonfat	ai_translation_grok_4.7_high_fast
+330458	椰子油	Oil, coconut	ai_translation_grok_4.7_high_fast
+331897	鸡，肉用仔鸡（烤用或炸用），鸡小腿，仅肉，熟，焖	Chicken, broilers or fryers, drumstick, meat only, cooked, braised	ai_translation_grok_4.7_high_fast
+331960	鸡，肉用仔鸡（烤用或炸用），鸡胸，去皮，去骨，仅肉，熟，焖	Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised	ai_translation_grok_4.7_high_fast
+332282	意大利面酱，细面/玛丽娜拉，即食	Sauce, pasta, spaghetti/marinara, ready-to-serve	ai_translation_grok_4.7_high_fast
+332397	火腿，切片，预包装，熟食肉（96%无脂，加水）	Ham, sliced, pre-packaged, deli meat (96%fat free, water added)	ai_translation_grok_4.7_high_fast
+332791	橄榄，青，曼萨尼亚，填皮门托甜椒	Olives, green, Manzanilla, stuffed with pimiento	ai_translation_grok_4.7_high_fast
+333008	饼干，燕麦，软质，含葡萄干	Cookies, oatmeal, soft, with raisins	ai_translation_grok_4.7_high_fast
+333281	番茄，罐装，红色，成熟，切丁	Tomatoes, canned, red, ripe, diced	ai_translation_grok_4.7_high_fast
+333374	鱼，黑线鳕，生	Fish, haddock, raw	ai_translation_grok_4.7_high_fast
+333476	鱼，狭鳕，生	Fish, pollock, raw	ai_translation_grok_4.7_high_fast
+334194	鱼，金枪鱼，浅色肉，水浸罐头，沥干固形物	Fish, tuna, light, canned in water, drained solids	ai_translation_grok_4.7_high_fast
+334536	餐厅，中式，炒饭，不含肉	Restaurant, Chinese, fried rice, without meat	ai_translation_grok_4.7_high_fast
+334628	餐厅，拉美，塔马利，猪肉	Restaurant, Latino, tamale, pork	ai_translation_grok_4.7_high_fast
+334720	餐厅，拉美，普普萨配豆（普普萨，豆）	Restaurant, Latino, pupusas con frijoles (pupusas, bean)	ai_translation_grok_4.7_high_fast
+746758	牛肉，腰肉，里脊烤块，仅可分离瘦肉，去骨，修整至0英寸脂肪，精选级（Select），熟，烤	"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted"	ai_translation_grok_4.7_high_fast
+746759	牛肉，腰肉，上腰牛排，去骨，带脂边，仅可分离瘦肉，修整至1/8英寸脂肪，优选级（Choice），生	"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw"	ai_translation_grok_4.7_high_fast
+746760	牛肉，后腿，后腿眼肉烤块，去骨，仅可分离瘦肉，修整至0英寸脂肪，精选级（Select），生	"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw"	ai_translation_grok_4.7_high_fast
+746761	牛肉，后腿，上后腿肉烤块，去骨，仅可分离瘦肉，修整至0英寸脂肪，精选级（Select），生	"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw"	ai_translation_grok_4.7_high_fast
+746762	牛肉，短腰肉，波特豪斯牛排，仅可分离瘦肉，修整至1/8英寸脂肪，精选级（Select），生	"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw"	ai_translation_grok_4.7_high_fast
+746763	牛肉，短腰肉，丁骨牛排，带骨，仅可分离瘦肉，修整至1/8英寸脂肪，优选级（Choice），熟，烤架烤	"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled"	ai_translation_grok_4.7_high_fast
+746764	胡萝卜，冷冻，未制备	Carrots, frozen, unprepared	ai_translation_grok_4.7_high_fast
+746765	奶酪，干白，克索塞科	Cheese, dry white, queso seco	ai_translation_grok_4.7_high_fast
+746766	奶酪，里科塔，全脂牛奶	Cheese, ricotta, whole milk	ai_translation_grok_4.7_high_fast
+746767	奶酪，瑞士	Cheese, swiss	ai_translation_grok_4.7_high_fast
+746768	无花果，干制，未煮	Figs, dried, uncooked	ai_translation_grok_4.7_high_fast
+746769	生菜，科斯或罗马，生	Lettuce, cos or romaine, raw	ai_translation_grok_4.7_high_fast
+746770	甜瓜，坎塔卢普，生	Melons, cantaloupe, raw	ai_translation_grok_4.7_high_fast
+746771	橙子，生，脐橙	Oranges, raw, navels	ai_translation_grok_4.7_high_fast
+746772	牛奶，低脂，液态，1%乳脂，添加维生素A和维生素D	Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D	ai_translation_grok_4.7_high_fast
+746773	梨，生，巴特利特	Pears, raw, bartlett	ai_translation_grok_4.7_high_fast
+746774	餐厅，中式，糖醋猪肉	Restaurant, Chinese, sweet and sour pork	ai_translation_grok_4.7_high_fast
+746775	盐，餐桌盐，加碘	Salt, table, iodized	ai_translation_grok_4.7_high_fast
+746776	牛奶，脱脂，液态，添加维生素A和维生素D（无脂或脱脂）	Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)	ai_translation_grok_4.7_high_fast
+746777	酱，莎莎，即食	Sauce, salsa, ready-to-serve	ai_translation_grok_4.7_high_fast
+746778	牛奶，减脂，液态，2%乳脂，添加维生素A和维生素D	Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D	ai_translation_grok_4.7_high_fast
+746779	香肠，早餐香肠，牛肉，预煮，未制备	Sausage, breakfast sausage, beef, pre-cooked, unprepared	ai_translation_grok_4.7_high_fast
+746780	香肠，意大利式，猪肉，温和，熟，平底锅煎	Sausage, Italian, pork, mild, cooked, pan-fried	ai_translation_grok_4.7_high_fast
+746781	香肠，猪肉，乔里佐，肠节或绞碎，熟，平底锅煎	Sausage, pork, chorizo, link or ground, cooked, pan-fried	ai_translation_grok_4.7_high_fast
+746782	牛奶，全脂，乳脂3.25%，添加维生素D	Milk, whole, 3.25% milkfat, with added vitamin D	ai_translation_grok_4.7_high_fast
+746783	香肠，火鸡肉，早餐肠节，温和，生	Sausage, turkey, breakfast links, mild, raw	ai_translation_grok_4.7_high_fast
+746784	糖，白砂糖	Sugars, granulated	ai_translation_grok_4.7_high_fast
+746785	火鸡肉，绞碎，瘦肉93%，脂肪7%，平底锅烙碎粒	Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles	ai_translation_grok_4.7_high_fast
+746952	火腿，切片，餐厅	Ham, sliced, restaurant	ai_translation_grok_4.7_high_fast
+747429	奶酪，美式，餐厅	Cheese, American, restaurant	ai_translation_grok_4.7_high_fast
+747430	干豆，中红芸豆（水分0%）	Beans, Dry, Medium Red (0% moisture)	ai_translation_grok_4.7_high_fast
+747431	干豆，红芸豆（水分0%）	Beans, Dry, Red (0% moisture)	ai_translation_grok_4.7_high_fast
+747432	干豆，五月花芸豆（水分0%）	Beans, Dry, Flor de Mayo (0% moisture)	ai_translation_grok_4.7_high_fast
+747433	干豆，褐色芸豆（水分0%）	Beans, Dry, Brown (0% moisture)	ai_translation_grok_4.7_high_fast
+747434	干豆，茶色芸豆（水分0%）	Beans, Dry, Tan (0% moisture)	ai_translation_grok_4.7_high_fast
+747435	干豆，浅茶色芸豆（水分0%）	Beans, Dry, Light Tan (0% moisture)	ai_translation_grok_4.7_high_fast
+747436	干豆，卡里奥卡芸豆（水分0%）	Beans, Dry, Carioca (0% moisture)	ai_translation_grok_4.7_high_fast
+747437	干豆，蔓越莓芸豆（水分0%）	Beans, Dry, Cranberry (0% moisture)	ai_translation_grok_4.7_high_fast
+747438	干豆，浅红腰豆（水分0%）	Beans, Dry, Light Red Kidney (0% moisture)	ai_translation_grok_4.7_high_fast
+747439	干豆，粉芸豆（水分0%）	Beans, Dry, Pink (0% moisture)	ai_translation_grok_4.7_high_fast
+747440	干豆，深红腰豆（水分0%）	Beans, Dry, Dark Red Kidney (0% moisture)	ai_translation_grok_4.7_high_fast
+747441	干豆，海军豆（水分0%）	Beans, Dry, Navy (0% moisture)	ai_translation_grok_4.7_high_fast
+747442	干豆，小白芸豆（水分0%）	Beans, Dry, Small White (0% moisture)	ai_translation_grok_4.7_high_fast
+747443	干豆，小红芸豆（水分0%）	Beans, Dry, Small Red (0% moisture)	ai_translation_grok_4.7_high_fast
+747444	干豆，黑芸豆（水分0%）	Beans, Dry, Black (0% moisture)	ai_translation_grok_4.7_high_fast
+747445	干豆，平托芸豆（水分0%）	Beans, Dry, Pinto (0% moisture)	ai_translation_grok_4.7_high_fast
+747446	干豆，大北方芸豆（水分0%）	Beans, Dry, Great Northern (0% moisture)	ai_translation_grok_4.7_high_fast
+747447	西兰花，生	Broccoli, raw	ai_translation_grok_4.7_high_fast
+747693	番茄沙司，餐厅	Ketchup, restaurant	ai_translation_grok_4.7_high_fast
+747997	鸡蛋，A级，大号，蛋白	Eggs, Grade A, Large, egg white	ai_translation_grok_4.7_high_fast
+748236	鸡蛋，A级，大号，蛋黄	Eggs, Grade A, Large, egg yolk	ai_translation_grok_4.7_high_fast
+748278	卡诺拉油	Oil, canola	ai_translation_grok_4.7_high_fast
+748323	玉米油	Oil, corn	ai_translation_grok_4.7_high_fast
+748366	大豆油	Oil, soybean	ai_translation_grok_4.7_high_fast
+748608	特级初榨橄榄油	Oil, olive, extra virgin	ai_translation_grok_4.7_high_fast
+748967	鸡蛋A级大号全蛋	Eggs, Grade A, Large, egg whole	ai_translation_grok_4.7_high_fast
+749420	餐厅熟制腌制猪肉培根	Pork, cured, bacon, cooked, restaurant	ai_translation_grok_4.7_high_fast
+789828	无盐条状黄油	Butter, stick, unsalted	ai_translation_grok_4.7_high_fast
+789890	强化漂白通用小麦粉	Flour, wheat, all-purpose, enriched, bleached	ai_translation_grok_4.7_high_fast
+789951	强化未漂白通用小麦粉	Flour, wheat, all-purpose, enriched, unbleached	ai_translation_grok_4.7_high_fast
+790018	未强化未漂白通用小麦粉	Flour, wheat, all-purpose, unenriched, unbleached	ai_translation_grok_4.7_high_fast
+790085	未强化全麦小麦粉	Flour, whole wheat, unenriched	ai_translation_grok_4.7_high_fast
+790146	强化未漂白白面包粉	Flour, bread, white, enriched, unbleached	ai_translation_grok_4.7_high_fast
+790214	未强化白大米粉	Flour, rice, white, unenriched	ai_translation_grok_4.7_high_fast
+790276	强化黄玉米细粉	Flour, corn, yellow, fine meal, enriched	ai_translation_grok_4.7_high_fast
+790508	加盐条状黄油	Butter, stick, salted	ai_translation_grok_4.7_high_fast
+790577	生红洋葱	Onions, red, raw	ai_translation_grok_4.7_high_fast
+790646	生黄洋葱	Onions, yellow, raw	ai_translation_grok_4.7_high_fast
+1104647	生大蒜	Garlic, raw	ai_translation_grok_4.7_high_fast
+1104705	脱脂大豆粉	Flour, soy, defatted	ai_translation_grok_4.7_high_fast
+1104766	全脂大豆粉	Flour, soy, full-fat	ai_translation_grok_4.7_high_fast
+1104812	糙米粉	Flour, rice, brown	ai_translation_grok_4.7_high_fast
+1104867	糯米粉	Flour, rice, glutinous	ai_translation_grok_4.7_high_fast
+1104913	未强化未漂白糕点粉	Flour, pastry, unenriched, unbleached	ai_translation_grok_4.7_high_fast
+1104962	生白洋葱	Onions, white, raw	ai_translation_grok_4.7_high_fast
+1105073	过熟生香蕉	Bananas, overripe, raw	ai_translation_grok_4.7_high_fast
+1105314	成熟及微熟生香蕉	Bananas, ripe and slightly ripe, raw	ai_translation_grok_4.7_high_fast
+1750339	带皮生红元帅苹果	Apples, red delicious, with skin, raw	ai_translation_grok_4.7_high_fast
+1750340	带皮生富士苹果	Apples, fuji, with skin, raw	ai_translation_grok_4.7_high_fast
+1750341	带皮生嘎拉苹果	Apples, gala, with skin, raw	ai_translation_grok_4.7_high_fast
+1750342	带皮生澳洲青苹果	Apples, granny smith, with skin, raw	ai_translation_grok_4.7_high_fast
+1750343	带皮生蜜脆苹果	Apples, honeycrisp, with skin, raw	ai_translation_grok_4.7_high_fast
+1750348	花生油	Oil, peanut	ai_translation_grok_4.7_high_fast
+1750349	葵花籽油	Oil, sunflower	ai_translation_grok_4.7_high_fast
+1750350	红花籽油	Oil, safflower	ai_translation_grok_4.7_high_fast
+1750351	特淡橄榄油	Oil, olive, extra light	ai_translation_grok_4.7_high_fast
+1999626	猴头菇	Mushroom, lion's mane	ai_translation_grok_4.7_high_fast
+1999627	平菇	Mushroom, oyster	ai_translation_grok_4.7_high_fast
+1999628	香菇	Mushrooms, shiitake	ai_translation_grok_4.7_high_fast
+1999629	白蘑菇	Mushrooms, white button	ai_translation_grok_4.7_high_fast
+1999630	豆浆，未加糖，原味，常温	Soy milk, unsweetened, plain, shelf stable	ai_translation_grok_4.7_high_fast
+1999631	巴旦木奶，未加糖，原味，常温	Almond milk, unsweetened, plain, shelf stable	ai_translation_grok_4.7_high_fast
+1999632	菠菜，幼嫩	Spinach, baby	ai_translation_grok_4.7_high_fast
+1999633	菠菜，成熟	Spinach, mature	ai_translation_grok_4.7_high_fast
+1999634	罗马番茄	Tomato, roma	ai_translation_grok_4.7_high_fast
+2003586	00号面粉	Flour, 00	ai_translation_grok_4.7_high_fast
+2003587	斯佩尔特全谷物面粉	Flour, spelt, whole grain	ai_translation_grok_4.7_high_fast
+2003588	粗粒小麦粉，粗粒及半粗粒	Flour, semolina, coarse and semi-coarse	ai_translation_grok_4.7_high_fast
+2003589	粗粒小麦粉，细粒	Flour, semolina, fine	ai_translation_grok_4.7_high_fast
+2003590	苹果汁，添加维生素C，浓缩还原，常温	Apple juice, with added vitamin C, from concentrate, shelf stable	ai_translation_grok_4.7_high_fast
+2003591	橙汁，无果肉，未强化，浓缩还原，冷藏	Orange juice, no pulp, not fortified, from concentrate, refrigerated	ai_translation_grok_4.7_high_fast
+2003592	紫葡萄汁，添加维生素C，浓缩还原，常温	Grape juice, purple, with added vitamin C, from concentrate, shelf stable	ai_translation_grok_4.7_high_fast
+2003593	白葡萄汁，添加维生素C，浓缩还原，常温	Grape juice, white, with added vitamin C, from concentrate, shelf stable	ai_translation_grok_4.7_high_fast
+2003594	蔓越莓汁，未强化，浓缩还原，常温	Cranberry juice, not fortified, from concentrate, shelf stable	ai_translation_grok_4.7_high_fast
+2003595	红葡萄柚汁，未强化，非浓缩还原，冷藏	Grapefruit juice, red, not fortified, not from concentrate, refrigerated	ai_translation_grok_4.7_high_fast
+2003596	番茄汁，含添加配料，浓缩还原，常温	Tomato juice, with added ingredients, from concentrate, shelf stable	ai_translation_grok_4.7_high_fast
+2003597	橙汁，无果肉，未强化，非浓缩还原，冷藏	Orange juice, no pulp, not fortified, not from concentrate, refrigerated	ai_translation_grok_4.7_high_fast
+2003598	波特贝拉菇	Mushroom, portabella	ai_translation_grok_4.7_high_fast
+2003599	杏鲍菇	Mushroom, king oyster	ai_translation_grok_4.7_high_fast
+2003600	金针菇	Mushroom, enoki	ai_translation_grok_4.7_high_fast
+2003601	克里米尼菇	Mushroom, crimini	ai_translation_grok_4.7_high_fast
+2003602	灰树花	Mushroom, maitake	ai_translation_grok_4.7_high_fast
+2003603	真姬菇	Mushroom, beech	ai_translation_grok_4.7_high_fast
+2003604	茶树菇	Mushroom, pioppini	ai_translation_grok_4.7_high_fast
+2257044	豆浆，加糖，原味，冷藏	Soy milk, sweetened, plain, refrigerated	ai_translation_grok_4.7_high_fast
+2257045	巴旦木奶，未加糖，原味，冷藏	Almond milk, unsweetened, plain, refrigerated	ai_translation_grok_4.7_high_fast
+2257046	燕麦奶，未加糖，原味，冷藏	Oat milk, unsweetened, plain, refrigerated	ai_translation_grok_4.7_high_fast
+2258586	胡萝卜，成熟，生	Carrots, mature, raw	ai_translation_grok_4.7_high_fast
+2258587	胡萝卜，迷你，生	Carrots, baby, raw	ai_translation_grok_4.7_high_fast
+2258588	灯笼甜椒，绿色，生	Peppers, bell, green, raw	ai_translation_grok_4.7_high_fast
+2258589	灯笼甜椒，黄色，生	Peppers, bell, yellow, raw	ai_translation_grok_4.7_high_fast
+2258590	灯笼甜椒，红色，生	Peppers, bell, red, raw	ai_translation_grok_4.7_high_fast
+2258591	灯笼甜椒，橙色，生	Peppers, bell, orange, raw	ai_translation_grok_4.7_high_fast
+2259792	酪乳，低脂	Buttermilk, low fat	ai_translation_grok_4.7_high_fast
+2259793	酸奶，原味，全脂牛奶	Yogurt, plain, whole milk	ai_translation_grok_4.7_high_fast
+2259794	酸奶，希腊式，原味，全脂牛奶	Yogurt, Greek, plain, whole milk	ai_translation_grok_4.7_high_fast
+2259795	奶酪，帕玛森，磨碎，冷藏	Cheese, parmesan, grated, refrigerated	ai_translation_grok_4.7_high_fast
+2259796	奶酪，菲达，全脂牛奶，碎	Cheese, feta, whole milk, crumbled	ai_translation_grok_4.7_high_fast
+2261420	杏仁粉	Flour, almond	ai_translation_grok_4.7_high_fast
+2261421	燕麦粉，全谷物	Flour, oat, whole grain	ai_translation_grok_4.7_high_fast
+2261422	马铃薯粉	Flour, potato	ai_translation_grok_4.7_high_fast
+2262072	花生酱，柔滑	Peanut butter, creamy	ai_translation_grok_4.7_high_fast
+2262073	芝麻酱，柔滑	Sesame butter, creamy	ai_translation_grok_4.7_high_fast
+2262074	杏仁酱，柔滑	Almond butter, creamy	ai_translation_grok_4.7_high_fast
+2262075	亚麻籽，磨碎	Flaxseed, ground	ai_translation_grok_4.7_high_fast
+2346384	茅屋奶酪，全脂，大凝块或小凝块	Cottage cheese, full fat, large or small curd	ai_translation_grok_4.7_high_fast
+2346385	奶油奶酪，全脂，块状	Cream cheese, full fat, block	ai_translation_grok_4.7_high_fast
+2346386	重奶油	Cream, heavy	ai_translation_grok_4.7_high_fast
+2346387	酸奶油，全脂	Cream, sour, full fat	ai_translation_grok_4.7_high_fast
+2346388	生菜，冰山，生	Lettuce, iceberg, raw	ai_translation_grok_4.7_high_fast
+2346389	生菜，罗马，绿色，生	Lettuce, romaine, green, raw	ai_translation_grok_4.7_high_fast
+2346390	生菜，散叶，红色，生	Lettuce, leaf, red, raw	ai_translation_grok_4.7_high_fast
+2346391	生菜，散叶，绿色，生	Lettuce, leaf, green, raw	ai_translation_grok_4.7_high_fast
+2346392	松子，生	Nuts, pine nuts, raw	ai_translation_grok_4.7_high_fast
+2346393	杏仁，整粒，生	Nuts, almonds, whole, raw	ai_translation_grok_4.7_high_fast
+2346394	核桃，英国，半片，生	Nuts, walnuts, English, halves, raw	ai_translation_grok_4.7_high_fast
+2346395	碧根果，半片，生	Nuts, pecans, halves, raw	ai_translation_grok_4.7_high_fast
+2346396	燕麦，全谷物，压片，老式	Oats, whole grain, rolled, old fashioned	ai_translation_grok_4.7_high_fast
+2346397	燕麦，全谷物，钢切	Oats, whole grain, steel cut	ai_translation_grok_4.7_high_fast
+2346398	菠萝，生	Pineapple, raw	ai_translation_grok_4.7_high_fast
+2346399	甜樱桃，深红色，生	Cherries, sweet, dark red, raw	ai_translation_grok_4.7_high_fast
+2346400	嫩荚菜豆，绿色，生	Beans, snap, green, raw	ai_translation_grok_4.7_high_fast
+2346401	马铃薯，拉塞特，去皮，生	Potatoes, russet, without skin, raw	ai_translation_grok_4.7_high_fast
+2346402	马铃薯，红色，去皮，生	Potatoes, red, without skin, raw	ai_translation_grok_4.7_high_fast
+2346403	马铃薯，金色，去皮，生	Potatoes, gold, without skin, raw	ai_translation_grok_4.7_high_fast
+2346404	甘薯，橙肉，去皮，生	Sweet potatoes, orange flesh, without skin, raw	ai_translation_grok_4.7_high_fast
+2346405	芹菜，生	Celery, raw	ai_translation_grok_4.7_high_fast
+2346406	黄瓜，带皮，生	Cucumber, with peel, raw	ai_translation_grok_4.7_high_fast
+2346407	结球甘蓝，绿色，生	Cabbage, green, raw	ai_translation_grok_4.7_high_fast
+2346408	结球甘蓝，红色，生	Cabbage, red, raw	ai_translation_grok_4.7_high_fast
+2346409	草莓，生	Strawberries, raw	ai_translation_grok_4.7_high_fast
+2346410	树莓，生	Raspberries, raw	ai_translation_grok_4.7_high_fast
+2346411	蓝莓，生	Blueberries, raw	ai_translation_grok_4.7_high_fast
+2346412	葡萄，红色，无籽，生	Grapes, red, seedless, raw	ai_translation_grok_4.7_high_fast
+2346413	葡萄，绿色，无籽，生	Grapes, green, seedless, raw	ai_translation_grok_4.7_high_fast
+2346414	苹果泥，未加糖，添加维生素C	Applesauce, unsweetened, with added vitamin C	ai_translation_grok_4.7_high_fast
+2512371	籽粒苋粉	Flour, amaranth	ai_translation_grok_4.7_high_fast
+2512372	藜麦粉	Flour, quinoa	ai_translation_grok_4.7_high_fast
+2512373	高粱粉	Flour, sorghum	ai_translation_grok_4.7_high_fast
+2512374	荞麦粉	Flour, buckwheat	ai_translation_grok_4.7_high_fast
+2512375	黑麦粉	Flour, rye	ai_translation_grok_4.7_high_fast
+2512376	大麦粉	Flour, barley	ai_translation_grok_4.7_high_fast
+2512377	木薯粉	Flour, cassava	ai_translation_grok_4.7_high_fast
+2512378	荞麦，全谷物	Buckwheat, whole grain	ai_translation_grok_4.7_high_fast
+2512379	黍，全谷物	Millet, whole grain	ai_translation_grok_4.7_high_fast
+2512380	糙米，长粒，未强化，生	Rice, brown, long grain, unenriched, raw	ai_translation_grok_4.7_high_fast
+2512381	白米，长粒，未强化，生	Rice, white, long grain, unenriched, raw	ai_translation_grok_4.7_high_fast
+2514743	绞牛肉，90%瘦肉/10%脂肪，生	Beef, ground, 90% lean meat / 10% fat, raw	ai_translation_grok_4.7_high_fast
+2514744	绞牛肉，80%瘦肉/20%脂肪，生	Beef, ground, 80% lean meat / 20% fat, raw	ai_translation_grok_4.7_high_fast
+2514745	绞猪肉，生	Pork, ground, raw	ai_translation_grok_4.7_high_fast
+2514746	绞鸡肉，含添加剂，生	Chicken, ground, with additives, raw	ai_translation_grok_4.7_high_fast
+2514747	绞火鸡肉，93%瘦肉/7%脂肪，生	Turkey, ground, 93% lean/ 7% fat, raw	ai_translation_grok_4.7_high_fast
+2515373	坚果，巴西坚果，生	Nuts, brazilnuts, raw	ai_translation_grok_4.7_high_fast
+2515374	坚果，腰果，生	Nuts, cashew nuts, raw	ai_translation_grok_4.7_high_fast
+2515375	坚果，榛子或欧洲榛子，生	Nuts, hazelnuts or filberts, raw	ai_translation_grok_4.7_high_fast
+2515376	花生，生	Peanuts, raw	ai_translation_grok_4.7_high_fast
+2515377	栗子粉	Flour, chestnut	ai_translation_grok_4.7_high_fast
+2515378	坚果，澳洲坚果，生	Nuts, macadamia nuts, raw	ai_translation_grok_4.7_high_fast
+2515379	坚果，开心果，生	Nuts, pistachio nuts, raw	ai_translation_grok_4.7_high_fast
+2515380	种子，南瓜籽（佩皮塔），生	Seeds, pumpkin seeds (pepitas), raw	ai_translation_grok_4.7_high_fast
+2515381	种子，葵花籽，仁，生	Seeds, sunflower seed, kernel, raw	ai_translation_grok_4.7_high_fast
+2515382	椰子粉	Flour, coconut	ai_translation_grok_4.7_high_fast
+2644281	菜豆，卡内利尼豆，干	Beans, cannellini, dry	ai_translation_grok_4.7_high_fast
+2644282	鹰嘴豆（加尔班佐豆，孟加拉鹰嘴豆），干	Chickpeas, (garbanzo beans, bengal gram), dry	ai_translation_grok_4.7_high_fast
+2644283	小扁豆，干	Lentils, dry	ai_translation_grok_4.7_high_fast
+2644284	黑眼豆，干	Blackeye pea, dry	ai_translation_grok_4.7_high_fast
+2644285	菜豆，黑芸豆，罐装，添加钠，沥干并冲洗	Beans, black, canned, sodium added, drained and rinsed	ai_translation_grok_4.7_high_fast
+2644286	菜豆，海军豆，罐装，添加钠，沥干并冲洗	Beans, navy, canned, sodium added, drained and rinsed	ai_translation_grok_4.7_high_fast
+2644287	菜豆，卡内利尼豆，罐装，添加钠，沥干并冲洗	Beans, cannellini, canned, sodium added, drained and rinsed	ai_translation_grok_4.7_high_fast
+2644288	鹰嘴豆（加尔班佐豆，孟加拉鹰嘴豆），罐装，添加钠，沥干并冲洗	Chickpeas (garbanzo beans, bengal gram), canned, sodium added, drained and rinsed	ai_translation_grok_4.7_high_fast
+2644289	菜豆，芸豆，深红色，罐装，添加钠，添加糖，沥干并冲洗	Beans, kidney, dark red, canned, sodium added, sugar added, drained and rinsed	ai_translation_grok_4.7_high_fast
+2644290	菜豆，芸豆，浅红色，罐装，添加钠，添加糖，沥干并冲洗	Beans, kidney, light red, canned, sodium added, sugar added, drained and rinsed	ai_translation_grok_4.7_high_fast
+2644291	豌豆，绿色，甜，罐装，添加钠，添加糖，沥干并冲洗	Peas, green, sweet, canned, sodium added, sugar added, drained and rinsed	ai_translation_grok_4.7_high_fast
+2644292	菜豆，平托豆，罐装，添加钠，沥干并冲洗	Beans, pinto, canned, sodium added, drained and rinsed	ai_translation_grok_4.7_high_fast
+2644293	黑眼豆，罐装，添加钠，沥干并冲洗	Blackeye pea, canned, sodium added, drained and rinsed	ai_translation_grok_4.7_high_fast
+2644294	菜豆，大北方豆，罐装，添加钠，沥干并冲洗	Beans, great northern, canned, sodium added, drained and rinsed	ai_translation_grok_4.7_high_fast
+2646168	猪肉，通脊，去骨，生	Pork, loin, boneless, raw	ai_translation_grok_4.7_high_fast
+2646169	猪肉，通脊，里脊，去骨，生	Pork, loin, tenderloin, boneless, raw	ai_translation_grok_4.7_high_fast
+2646170	鸡肉，胸肉，去骨，去皮，生	Chicken, breast, boneless, skinless, raw	ai_translation_grok_4.7_high_fast
+2646171	鸡肉，大腿肉，去骨，去皮，生	Chicken, thigh, boneless, skinless, raw	ai_translation_grok_4.7_high_fast
+2646172	牛肉，肋眼，牛排，去骨，优选级，生	Beef, ribeye, steak, boneless, choice, raw	ai_translation_grok_4.7_high_fast
+2646173	牛肉，后腿，上后腿肉，去骨，优选级，生	Beef, round, top round, boneless, choice, raw	ai_translation_grok_4.7_high_fast
+2646174	牛肉，肩肉，烤块，去骨，优选级，生	Beef, chuck, roast, boneless, choice, raw	ai_translation_grok_4.7_high_fast
+2646175	牛肉，侧腹肉，牛排，去骨，优选级，生	Beef, flank, steak, boneless, choice, raw	ai_translation_grok_4.7_high_fast
+2647437	酸奶，原味，脱脂	Yogurt, plain, nonfat	ai_translation_grok_4.7_high_fast
+2647438	干酪，蒙特雷杰克，固体	Cheese, monterey jack, solid	ai_translation_grok_4.7_high_fast
+2647439	干酪，巴氏杀菌再制干酪食品或制品，美式，单片装	Cheese, pasteurized process cheese food or product, American, singles	ai_translation_grok_4.7_high_fast
+2647440	干酪，普罗沃洛内，切片	Cheese, provolone, sliced	ai_translation_grok_4.7_high_fast
+2647441	干酪，瓦哈卡，固体	Cheese, oaxaca, solid	ai_translation_grok_4.7_high_fast
+2647442	干酪，奎索弗雷斯科（新鲜干酪），固体	Cheese, queso fresco, solid	ai_translation_grok_4.7_high_fast
+2647443	干酪，科蒂哈，固体	Cheese, cotija, solid	ai_translation_grok_4.7_high_fast
+2684440	鱼，鲑鱼，红鲑，野生捕捞，生	Fish, salmon, sockeye, wild caught, raw	ai_translation_grok_4.7_high_fast
+2684441	鱼，鲑鱼，大西洋鲑，养殖，生	Fish, salmon, Atlantic, farm raised, raw	ai_translation_grok_4.7_high_fast
+2684442	鱼，罗非鱼，养殖，生	Fish, tilapia, farm raised, raw	ai_translation_grok_4.7_high_fast
+2684443	甲壳类，虾，养殖，生	Crustaceans, shrimp, farm raised, raw	ai_translation_grok_4.7_high_fast
+2684444	鱼，鳕鱼，大西洋鳕，野生捕捞，生	Fish, cod, Atlantic, wild caught, raw	ai_translation_grok_4.7_high_fast
+2684445	鱼，鲶鱼，养殖，生	Fish, catfish, farm raised, raw	ai_translation_grok_4.7_high_fast
+2684446	甲壳类，蟹，蓝梭子蟹，块肉，巴氏杀菌，冷藏	Crustaceans, crab, blue swimming, lump, pasteurized, refrigerated	ai_translation_grok_4.7_high_fast
+2685568	南瓜，夏南瓜，绿色，西葫芦，含皮，生	Squash, summer, green, zucchini, includes skin, raw	ai_translation_grok_4.7_high_fast
+2685569	南瓜，夏南瓜，黄色，含皮，生	Squash, summer, yellow, includes skin, raw	ai_translation_grok_4.7_high_fast
+2685570	南瓜，冬南瓜，胡桃南瓜，生	Squash, winter, butternut, raw	ai_translation_grok_4.7_high_fast
+2685571	南瓜，冬南瓜，橡子南瓜，生	Squash, winter, acorn, raw	ai_translation_grok_4.7_high_fast
+2685572	白菜，小白菜，生	Cabbage, bok choy, raw	ai_translation_grok_4.7_high_fast
+2685573	花椰菜，生	Cauliflower, raw	ai_translation_grok_4.7_high_fast
+2685574	宽叶羽衣甘蓝，生	Collards, raw	ai_translation_grok_4.7_high_fast
+2685575	抱子甘蓝，生	Brussels sprouts, raw	ai_translation_grok_4.7_high_fast
+2685576	甜菜根，生	Beets, raw	ai_translation_grok_4.7_high_fast
+2685577	茄子，生	Eggplant, raw	ai_translation_grok_4.7_high_fast
+2685578	整番茄，罐装，含固形物和汁液，加盐	Tomatoes, whole, canned, solids and liquids, with salt added	ai_translation_grok_4.7_high_fast
+2685579	番茄酱汁，罐装，加盐	Tomato, sauce, canned, with salt added	ai_translation_grok_4.7_high_fast
+2685580	番茄膏，罐装，未加盐	Tomato, paste, canned, without salt added	ai_translation_grok_4.7_high_fast
+2685581	碎番茄，罐装	Tomatoes, crushed, canned	ai_translation_grok_4.7_high_fast
+2685582	番茄泥，罐装	Tomato, puree, canned	ai_translation_grok_4.7_high_fast
+2710815	杏，带皮，生	Apricot, with skin, raw	ai_translation_grok_4.7_high_fast
+2710816	甜瓜，蜜露瓜，生	Melons, honeydew, raw	ai_translation_grok_4.7_high_fast
+2710817	大蕉，成熟，生	Plantains, ripe, raw	ai_translation_grok_4.7_high_fast
+2710818	大蕉，未熟，生	Plantains, underripe, raw	ai_translation_grok_4.7_high_fast
+2710819	奇亚籽，干，生	Chia seeds, dry, raw	ai_translation_grok_4.7_high_fast
+2710820	布尔古尔小麦，干，生	Bulgur, dry, raw	ai_translation_grok_4.7_high_fast
+2710821	菰米，干，生	Wild rice, dry, raw	ai_translation_grok_4.7_high_fast
+2710822	芝麻菜，幼叶，生	Arugula, baby, raw	ai_translation_grok_4.7_high_fast
+2710823	芦笋，绿色，生	Asparagus, green, raw	ai_translation_grok_4.7_high_fast
+2710824	牛油果，哈斯，去皮，生	Avocado, Hass, peeled, raw	ai_translation_grok_4.7_high_fast
+2710825	黑米，未强化，生	Rice, black, unenriched, raw	ai_translation_grok_4.7_high_fast
+2710826	甜玉米，黄色和白色籽粒，新鲜，生	Corn, sweet, yellow and white kernels,  fresh, raw	ai_translation_grok_4.7_high_fast
+2710827	一粒小麦，谷粒，干，生	Einkorn, grain, dry, raw	ai_translation_grok_4.7_high_fast
+2710828	法罗小麦，珍珠型，干，生	Farro, pearled, dry, raw	ai_translation_grok_4.7_high_fast
+2710829	福尼奥，谷粒，干，生	Fonio, grain, dry, raw	ai_translation_grok_4.7_high_fast
+2710830	呼罗珊小麦，谷粒，干，生	Khorasan, grain, dry, raw	ai_translation_grok_4.7_high_fast
+2710831	猕猴桃，绿色，去皮，生	Kiwifruit (kiwi), green, peeled, raw	ai_translation_grok_4.7_high_fast
+2710832	蜜橘，无籽，去皮，生	Mandarin, seedless, peeled, raw	ai_translation_grok_4.7_high_fast
+2710833	芒果，汤米·阿特金斯，去皮，生	Mango, Tommy Atkins, peeled, raw	ai_translation_grok_4.7_high_fast
+2710834	芒果，阿陶尔福，去皮，生	Mango, Ataulfo, peeled, raw	ai_translation_grok_4.7_high_fast
+2710835	玉米粉，马萨哈里纳，白色或黄色，干，生	Corn flour, masa harina, white or yellow, dry, raw	ai_translation_grok_4.7_high_fast
+2710836	西洋梨，安茹，绿色，带皮，生	Pear, Anjou, green, with skin, raw	ai_translation_grok_4.7_high_fast
+2710837	李子，黑色，带皮，生	Plum, black, with skin, raw	ai_translation_grok_4.7_high_fast
+2710838	红米，未强化，干，生	Rice, red, unenriched, dry, raw	ai_translation_grok_4.7_high_fast
+2710839	高粱麸皮，白色，未强化，干，生	Sorghum bran, white, unenriched, dry, raw	ai_translation_grok_4.7_high_fast
+2710840	高粱粉，白色，珍珠型，未强化，干，生	Sorghum flour, white, pearled, unenriched, dry, raw	ai_translation_grok_4.7_high_fast
+2710841	高粱，谷粒，白色，珍珠型，未强化，干，生	Sorghum grain, white, pearled, unenriched, dry, raw	ai_translation_grok_4.7_high_fast
+2710842	高粱，全谷物，白色，干，生	Sorghum, whole grain, white, dry, raw	ai_translation_grok_4.7_high_fast
+2710843	大蕉，过熟，生	Plantains, overripe, raw	ai_translation_grok_4.7_high_fast
+2727566	鸡琵琶腿，肉和皮，生	Chicken, drumstick, meat and skin, raw	ai_translation_grok_4.7_high_fast
+2727567	鸡大腿，肉和皮，生	Chicken, thigh, meat and skin, raw	ai_translation_grok_4.7_high_fast
+2727568	鸡翅，肉和皮，生	Chicken, wing, meat and skin, raw	ai_translation_grok_4.7_high_fast
+2727569	鸡胸，肉和皮，生	Chicken, breast, meat and skin, raw	ai_translation_grok_4.7_high_fast
+2727570	羔羊肉，绞碎，生	Lamb, ground, raw	ai_translation_grok_4.7_high_fast
+2727571	美洲野牛肉，绞碎，生	Bison, ground, raw	ai_translation_grok_4.7_high_fast
+2727572	牛肉，短腰肉（纽约客牛排），生	Beef, short loin (NY strip steak), raw	ai_translation_grok_4.7_high_fast
+2727573	牛肉，里脊牛排，生	Beef, tenderloin steak, raw	ai_translation_grok_4.7_high_fast
+2727574	牛肉，上沙朗牛排，生	Beef, top sirloin steak, raw	ai_translation_grok_4.7_high_fast
+2727575	猪肉，排，中段，生	Pork, chop, center cut, raw	ai_translation_grok_4.7_high_fast
+2727576	猪肉，五花肉，带皮，生	Pork, belly, with skin, raw	ai_translation_grok_4.7_high_fast
+2727577	泡泡果，去皮，去籽，生	Pawpaw, peeled, seeded, raw	ai_translation_grok_4.7_high_fast
+2727578	南瓜，派用南瓜，去皮，去籽，生	Squash, pie pumpkin, peeled, seeded, raw	ai_translation_grok_4.7_high_fast
+2727579	南瓜，金丝瓜，去皮，去籽，生	Squash, spaghetti, peeled, seeded, raw	ai_translation_grok_4.7_high_fast
+2727580	芜菁甘蓝，去皮，生	Rutabaga, peeled, raw	ai_translation_grok_4.7_high_fast
+2727581	黑莓，生	Blackberries, raw	ai_translation_grok_4.7_high_fast
+2727582	粘果酸浆，去壳，生	Tomatillos, dehusked, raw	ai_translation_grok_4.7_high_fast
+2727583	白菜，大白菜，叶，去茎，生	Cabbage, napa, leaf, destemmed, raw	ai_translation_grok_4.7_high_fast
+2727584	韭葱，鳞茎和绿叶，去根，生	Leeks, bulb and greens, root removed, raw	ai_translation_grok_4.7_high_fast
+2727585	青葱（小葱），鳞茎和绿叶，去根，生	Green onion, (scallion), bulb and greens, root removed, raw	ai_translation_grok_4.7_high_fast
+2727586	火葱，鳞茎，去皮，去根，生	Shallots, bulb, peeled, root removed, raw	ai_translation_grok_4.7_high_fast
+2727587	果汁，西梅，常温保存	Juice, prune, shelf-stable	ai_translation_grok_4.7_high_fast
+2727588	果汁，石榴，浓缩还原，常温保存	Juice, pomegranate, from concentrate, shelf-stable	ai_translation_grok_4.7_high_fast
+2727589	果汁，酸樱桃，浓缩还原，常温保存	Juice, tart cherry, from concentrate, shelf-stable	ai_translation_grok_4.7_high_fast
+2747652	鳀鱼，橄榄油浸罐头，加盐，沥干	Anchovies, canned in olive oil, with salt, drained	ai_translation_grok_4.7_high_fast
+2747653	甜菜叶，生	Beet greens, raw	ai_translation_grok_4.7_high_fast
+2747654	鳕鱼，太平洋或阿拉斯加，冷冻，野生捕捞	Cod, Pacific or Alaskan, frozen, wild caught	ai_translation_grok_4.7_high_fast
+2747655	茴香，球茎，生	Fennel, bulb, raw	ai_translation_grok_4.7_high_fast
+2747656	庸鲽，冷冻，野生捕捞	Halibut, frozen, wild caught	ai_translation_grok_4.7_high_fast
+2747657	龙虾，仅尾部，冷冻，野生捕捞	Lobster, tail only, frozen, wild caught	ai_translation_grok_4.7_high_fast
+2747658	鲯鳅，冷冻，野生捕捞	Mahi mahi, frozen, wild caught	ai_translation_grok_4.7_high_fast
+2747659	欧防风，生	Parsnips, raw	ai_translation_grok_4.7_high_fast
+2747660	辣椒，香蕉椒或匈牙利蜡椒，去籽，生	Peppers, banana or Hungarian wax, seeded, raw	ai_translation_grok_4.7_high_fast
+2747661	辣椒，哈拉佩纽椒，去籽，生	Peppers, jalapeno, seeded, raw	ai_translation_grok_4.7_high_fast
+2747662	辣椒，波布拉诺椒，去籽，生	Peppers, poblano, seeded, raw	ai_translation_grok_4.7_high_fast
+2747663	辣椒，塞拉诺椒，去籽，生	Peppers, serrano, seeded, raw	ai_translation_grok_4.7_high_fast
+2747664	红菊苣，生	Radicchio, raw	ai_translation_grok_4.7_high_fast
+2747665	萝卜，红皮，生	Radishes, red, raw	ai_translation_grok_4.7_high_fast
+2747666	扇贝，海湾扇贝，巴塔哥尼亚，冷冻，野生捕捞	Scallops, bay, Patagonian, frozen, wild caught	ai_translation_grok_4.7_high_fast
+2747667	扇贝，海扇贝，冷冻，野生捕捞	Scallops, sea, frozen, wild caught	ai_translation_grok_4.7_high_fast
+2747668	海鲈鱼，智利，冷冻，野生捕捞	Sea bass, Chilean, frozen, wild caught	ai_translation_grok_4.7_high_fast
+2747669	笛鲷，冷冻，野生捕捞	Snapper, frozen, wild caught	ai_translation_grok_4.7_high_fast
+2747670	雪蟹，仅蟹腿，冷冻	Snow crab, legs only, frozen  	ai_translation_grok_4.7_high_fast
+2747671	鱿鱼（卡拉马里），冷冻，仅筒	Squid (calamari), frozen, tubes only	ai_translation_grok_4.7_high_fast
+2747672	剑鱼，冷冻，野生捕捞	Swordfish, frozen, wild caught	ai_translation_grok_4.7_high_fast
+2747673	金枪鱼，阿希或黄鳍，冷冻，野生捕捞	Tuna, ahi or yellowfin, frozen, wild caught	ai_translation_grok_4.7_high_fast
+2747674	芜菁，生	Turnips, raw	ai_translation_grok_4.7_high_fast
+2747675	西瓜，无籽，仅果肉，生	Watermelon, seedless, flesh only, raw	ai_translation_grok_4.7_high_fast
+2747676	西瓜，无籽，仅瓜皮，生	Watermelon, seedless, rind only, raw	ai_translation_grok_4.7_high_fast
+2758975	大黄，茎，生	Rhubarb, stalk, raw	ai_translation_grok_4.7_high_fast
+2758976	蔓越莓，干制，加糖	Cranberries, dried, sweetened	ai_translation_grok_4.7_high_fast
+2758977	葡萄柚，生	Grapefruit, raw	ai_translation_grok_4.7_high_fast
+2758978	李子，干制（西梅），未煮	Plums, dried (prunes), uncooked	ai_translation_grok_4.7_high_fast
+2758979	葡萄干，金黄，无核	Raisins, golden, seedless	ai_translation_grok_4.7_high_fast
+2758980	葡萄干，深色，无核	Raisins, dark, seedless	ai_translation_grok_4.7_high_fast
+2758981	毛豆，冷冻，已制备	Edamame, frozen, prepared	ai_translation_grok_4.7_high_fast
+2758982	烤豆，原味，罐装，含猪肉	Baked beans, Original, canned, with pork	ai_translation_grok_4.7_high_fast
+2758983	豆，烤制，罐装，素食	Beans, baked, canned, vegetarian	ai_translation_grok_4.7_high_fast
+2758984	炒豆泥，罐装（斑豆）	Refried beans, canned (pinto)	ai_translation_grok_4.7_high_fast
+2758985	炒豆泥，罐装，素食	Refried beans, canned, vegetarian	ai_translation_grok_4.7_high_fast
+2758986	蛋黄酱，常规	Mayonnaise, Regular	ai_translation_grok_4.7_high_fast
+2758987	沙拉调料，意式调料，市售，常规	Salad dressing, Italian dressing, commercial, regular	ai_translation_grok_4.7_high_fast
+2758988	调料，牧场	Dressing, Ranch	ai_translation_grok_4.7_high_fast
+2758989	花生酱，幼滑	Peanut butter, Creamy	ai_translation_grok_4.7_high_fast
+2758990	加糖炼乳	Sweetened condensed milk	ai_translation_grok_4.7_high_fast
+2758991	博洛尼亚香肠，牛肉	Bologna, beef	ai_translation_grok_4.7_high_fast
+2758992	博洛尼亚香肠，经典	Bologna, classic	ai_translation_grok_4.7_high_fast
+2758993	面包，白色，市售	Bread, white, commercial	ai_translation_grok_4.7_high_fast
+2758994	面包，100%全麦，市售	Bread, 100% whole wheat, commercial	ai_translation_grok_4.7_high_fast
+2758995	面包，多谷物，市售	Bread, mulitgrain, commercial	ai_translation_grok_4.7_high_fast
+2758996	小麦粉墨西哥薄饼，常温稳定	Tortilla, wheat flour, shelf stable	ai_translation_grok_4.7_high_fast
+2758997	玉米墨西哥薄饼，常温稳定	Tortilla, corn, shelf stable	ai_translation_grok_4.7_high_fast
+2758998	意大利细面，干制，强化	Pasta, dry, enriched, spaghetti	ai_translation_grok_4.7_high_fast
+2759000	意大利细面，干制，全谷物	Pasta, dry, whole grain, spaghetti 	ai_translation_grok_4.7_high_fast
+2759001	午餐肉，火鸡，烤箱烤制，切片	Lunchmeat, turkey, oven roasted, sliced	ai_translation_grok_4.7_high_fast
+2759002	午餐肉，火腿，黑森林，切片	Lunchmeat, ham, black forest, sliced	ai_translation_grok_4.7_high_fast
+2759003	午餐肉，烤牛肉，切片，预包装	Lunchmeat, roast beef, sliced, prepackaged	ai_translation_grok_4.7_high_fast
+2759004	午餐肉，鸡胸肉，切片	Lunchmeat, chicken breast, sliced	ai_translation_grok_4.7_high_fast
+2759005	萨拉米香肠，硬质，切片	Salami, hard, sliced	ai_translation_grok_4.7_high_fast
+2759006	佩珀罗尼香肠，牛肉和猪肉，切片	Pepperoni, beef and pork, sliced	ai_translation_grok_4.7_high_fast
+2768188	阿拉斯加狭鳕，生	Alaska Pollock, raw	ai_translation_grok_4.7_high_fast
+2779240	高粱，膨化，有机	Sorghum, puffed, organic	ai_translation_grok_4.7_high_fast
+2779241	藜麦，膨化，有机	Quinoa, puffed, organic	ai_translation_grok_4.7_high_fast
+2779242	蘑菇玉米，膨化，有机	Mushroom corn, puffed, organic	ai_translation_grok_4.7_high_fast
+2779243	小米，膨化，有机	Millet, puffed, organic	ai_translation_grok_4.7_high_fast
+2779244	呼罗珊小麦，膨化，有机	Khorasan, puffed, organic	ai_translation_grok_4.7_high_fast
+2779245	卡姆特小麦，膨化，有机	Kamut, puffed, organic	ai_translation_grok_4.7_high_fast
+2779246	硬红冬小麦，膨化，有机	Winter wheat, hard red, puffed, organic	ai_translation_grok_4.7_high_fast
+2779247	荞麦，膨化，有机	Buckwheat, puffed, organic	ai_translation_grok_4.7_high_fast
+2779248	糙米，膨化，有机	Brown rice, puffed, organic	ai_translation_grok_4.7_high_fast
+2779249	苋米，膨化，有机	Amaranth, puffed, organic	ai_translation_grok_4.7_high_fast
+2779250	白米，膨化	Rice, white, puffed	ai_translation_grok_4.7_high_fast
+2779251	高粱，膨化	Sorghum, puffed	ai_translation_grok_4.7_high_fast
+2779252	藜麦，膨化	Quinoa, puffed	ai_translation_grok_4.7_high_fast
+2779253	燕麦，膨化	Oats, puffed	ai_translation_grok_4.7_high_fast
+2779254	硬粒小麦，膨化	Wheat, durum, puffed	ai_translation_grok_4.7_high_fast
+2779255	鹰嘴豆，膨化	Chickpeas, puffed	ai_translation_grok_4.7_high_fast
+2779256	糙米，膨化	Brown rice, puffed	ai_translation_grok_4.7_high_fast
+2779257	小米，膨化	Millet, puffed	ai_translation_grok_4.7_high_fast
+2779258	高粱粉，预糊化，有机	Sorghum, flour, pre-gelatinized, organic	ai_translation_grok_4.7_high_fast
+2779259	藜麦粉，预糊化，有机	Quinoa flour, pre-gelatinized, organic	ai_translation_grok_4.7_high_fast
+2779260	小米粉，预糊化，有机	Millet, flour, pre-gelatinized, organic	ai_translation_grok_4.7_high_fast
+2779261	有机粗磨预糊化糙米粉	Brown rice, flour, coarse ground, pre-gelatinized, organic	ai_translation_grok_4.7_high_fast
+2779262	有机预糊化籽粒苋粉	Amaranth, flour, pre-gelatinized, organic	ai_translation_grok_4.7_high_fast
+2779263	预糊化白米米粉	White rice, flour, pre-gelatinized	ai_translation_grok_4.7_high_fast
+2779264	预糊化高粱粉	Sorghum, flour, pre-gelatinized	ai_translation_grok_4.7_high_fast
+2779265	预糊化小米粉	Millet, flour, pre-gelatinized	ai_translation_grok_4.7_high_fast
+2779266	预糊化玉米粉	Corn, flour, pre-gelatinized	ai_translation_grok_4.7_high_fast
+2779267	预糊化鹰嘴豆粉	Chickpea flour, pre-gelatinized	ai_translation_grok_4.7_high_fast
+2779268	预糊化克恩扎粉	Kernza flour, pre-gelatinized	ai_translation_grok_4.7_high_fast
