@@ -208,11 +208,11 @@ struct JournalView: View {
         }
     }
 
-    private func present(_ value: Decimal, scale: Int16 = 1) -> String {
+    private func present(_ value: Decimal, scale: Int = 1) -> String {
         var source = value
         var rounded = Decimal()
         NSDecimalRound(&rounded, &source, scale, .plain)
-        return rounded.formatted(.number.precision(.fractionLength(0...Int(scale))))
+        return rounded.formatted(.number.precision(.fractionLength(0...scale)))
     }
 
     private func shift(_ days: Int) {
